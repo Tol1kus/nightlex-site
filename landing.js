@@ -8,10 +8,10 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').mat
 function $(s,c){return (c||doc).querySelector(s)}function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s))}
 
 /* ---------- мова ---------- */
-var EN={n1:'Real life',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Open',kick:'Free · no sign-up',
+var EN={n1:'Real life',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Open',kick:'For newcomers in Denmark',
 h1:'Learn Danish<br><span class="grad">for real life in Denmark.</span>',
 lead:'The pharmacy, the doctor, the kommune, work — learn exactly what you’ll need tomorrow. 15 minutes a day, and your night street comes alive day by day.',
-start:'Start learning',sec:'How to add it to your phone',pl1:'Free',pl2:'No ads',pl3:'iPhone & Android',pl4:'Beginner to B2',
+start:'Start learning',sec:'How to add it to your phone',pl1:'No sign-up',pl2:'15 min a day',pl3:'iPhone & Android',pl4:'Beginner to B2',
 ch1:'= 2:30',ch2:'A window lit up',ch3:'per lesson',
 e_life:'For real life',h_life:'What you need tomorrow',sub_life:'Not “the cat is on the table” — the phrases and numbers you meet every day in Denmark.',
 f1:'Lantern',f1p:'Phrases for the pharmacy, the doctor, school and 112. Show the phrase in big letters — or let the game say it for you.',f1s:'Do you have anything for a headache?',
@@ -31,18 +31,18 @@ t1:'Free',t1p:'The whole learning core is free. No ads, no sign-up.',t2:'Your da
 t3:'Honest about the texts',t3p:'Words and sentences were written by AI. Danish speakers have started checking them — we fix every mistake they find.',t4:'Who is behind this?',t4p:'NightLex is a small independent project for Ukrainians in Denmark.',
 dn:'Know a Dane? Ask them to check our sentences',dnp:'5 minutes · send them the link nightlex.com/da',
 e_faq:'Questions',h_faq:'What people usually ask',
-q1:'Is it really free?',a1x:'Yes. The whole learning core is free, with no ads and no sign-up.',
+q1:'Do I need to sign up?',a1x:'No. Open the game and start learning right away — no email, no password.',
 q2:'How do I put the game on my phone?',a2x:'Open app.nightlex.com and add it to your home screen: on iPhone — “Share” → “Add to Home Screen”, on Android — ⋮ → “Add to Home screen”. It takes 20 seconds.',
 q3:'I’m a complete beginner. Is it for me?',a3x:'Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start.',
 q4:'Where is my progress stored?',a4x:'On your phone. We do not ask for your email and do not track you. Add the game to your home screen — progress is kept more safely there.',
 q5:'Who checks the texts?',a5x:'Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game.',
 q6:'How much time a day?',a6x:'You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a pause.',
-h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'Free · no sign-up · iPhone & Android',
+h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'No sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licences',ft3:'Native speaker check'};
-var DA={n1:'Hverdagen',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Åbn',kick:'Gratis · uden login',
+var DA={n1:'Hverdagen',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Åbn',kick:'Uden login · 5 minutter',
 h1:'Hjælp ukrainere<br><span class="grad">med at lære dansk.</span>',
-lead:'NightLex er et gratis sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, kommunen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
-start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Gratis',pl2:'Ingen reklamer',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
+lead:'NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, kommunen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
+start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Uden login',pl2:'15 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
 ch1:'= 2:30',ch2:'Et vindue lyser op',ch3:'pr. lektion',
 e_life:'Til hverdagen',h_life:'Det, man har brug for i morgen',sub_life:'Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.',
 f1:'Lygten',f1p:'Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med store bogstaver på telefonen — eller lad spillet sige den for dig.',f1s:'У вас є щось від головного болю? (ukrainsk)',
@@ -62,13 +62,13 @@ t1:'Gratis',t1p:'Al grundlæggende læring er gratis. Ingen reklamer, uden login
 t3:'Ærligt om teksterne',t3p:'Ord og sætninger er skrevet af AI. Danskere er begyndt at tjekke dem — og vi retter hver fejl, de finder. Måske også dig?',t4:'Hvem står bag — og hvad sker der med mine svar?',t4p:'NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på vores server i EU (api.nightlex.com) uden navn, hvis du ikke selv skriver det, og bruges kun til at rette sætningerne.',
 dn:'Er du dansker? Hjælp os med at tjekke sætningerne',dnp:'5 minutter · uden login · dine svar gemmes på vores server',
 e_faq:'Spørgsmål',h_faq:'Det spørger folk tit om',
-q1:'Er det virkelig gratis?',a1x:'Ja. Al grundlæggende læring er gratis, uden reklamer og uden login.',
+q1:'Skal jeg oprette en konto?',a1x:'Nej. Du åbner tjeksiden og går i gang — uden e-mail og adgangskode.',
 q2:'Hvordan får jeg spillet på telefonen?',a2x:'Åbn app.nightlex.com og læg det på hjemmeskærmen: på iPhone — “Del” → “Føj til hjemmeskærm”, på Android — “Installer app”. Det tager 20 sekunder.',
 q3:'Hvordan kan jeg hjælpe som dansker?',a3x:'Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede.',
 q4:'Hvad sker der med mine svar?',a4x:'De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail.',
 q5:'Hvem tjekker teksterne?',a5x:'Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder.',
 q6:'Hvor lang tid om dagen?',a6x:'Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint.',
-h_final:'Hjælp en ukrainsk nabo<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Gratis · ingen login · 5 minutter',
+h_final:'Hjælp en ukrainsk nabo<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Uden login · 5 minutter',
 ft1:'Privatliv',ft2:'Kilder og licenser',ft3:'Tjek af modersmålstalere'};
 var UK={};$$('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(!(k in UK))UK[k]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
 var LANG=root.getAttribute('data-lang')||'uk';
@@ -106,7 +106,7 @@ var nav=$('#nav');function onScroll(){if(nav)nav.classList.toggle('on',scrollY>1
 
 /* ---------- вулиця ---------- */
 var ITEMS=[[50,'cat','Кіт на підвіконні','A cat on the windowsill','En kat i vinduet'],[120,'flow','Квіти на вікнах','Window flowers','Blomster i vinduerne'],
- [200,'gar','Гірлянда над вулицею','String lights','Lyskæder over gaden'],[300,'bike','Велосипед біля дверей','A bike by the door','En cykel ved døren'],
+ [200,'gar','Гірлянда над вулицею','String lights','Lyskæder over gaden'],[300,'ride','Велосипед біля дверей','A bike by the door','En cykel ved døren'],
  [420,'cafe','Столик кав\'ярні','A café table','Et cafébord'],[560,'tree','Ялинка на набережній','A tree on the quay','Et juletræ på kajen'],
  [720,'lant','Небесні ліхтарики','Sky lanterns','Himmellanterner'],[900,'mus','Вуличний музикант','A street musician','En gademusikant'],
  [1100,'fly','Світлячки над водою','Fireflies over the water','Ildfluer over vandet'],[1350,'shoot','Зорепад','Shooting stars','Stjerneskud'],
@@ -147,16 +147,20 @@ function streetSVG(full){var narrow=(window.innerWidth||1200)<700,W=narrow?640:1
  if(full)for(var key in it)s+=it[key];
  s+='<rect x="0" y="'+G+'" width="'+W+'" height="'+(H-G)+'" fill="#14102a"/><rect x="0" y="'+G+'" width="'+W+'" height="5" fill="#3a2f55"/>'+Array.from({length:Math.round(W/80)},function(_,j){return '<rect x="'+(j*80+18)+'" y="'+(G+16+(j%3)*12)+'" width="'+(28+(j%4)*12)+'" height="3.5" rx="1.5" fill="#ffd88a" opacity=".28"/>'}).join('');
  return '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMax slice">'+s+'</svg>'}
-function mountStreet(id,full){var el=$('#'+id);if(!el)return null;el.innerHTML=streetSVG(full);return el}
+function mountStreet(id,full){var el=$('#'+id);if(!el)return null;
+ if(window.nxStreet){el.classList.remove('scene');el.innerHTML=window.nxStreet((window.innerWidth||1200)<700?700:1200);return el}
+ if(window.NX_SCENE){var h=el.clientHeight||220,k=id==='playStreet'?1:1.2,w=h*k*390/330,n=Math.max(1,Math.ceil((el.clientWidth||innerWidth)/w));if(n%2===0)n++;
+  el.classList.add('scene');var th=Math.round(h*k),tw=Math.round(w);el.innerHTML=Array.from({length:n},function(_,i){return '<div class="sc-t'+(i===(n-1)/2?' mid':'')+'" style="width:'+tw+'px;height:'+th+'px">'+window.NX_SCENE+'</div>'}).join('');return el}
+ el.innerHTML=streetSVG(full);return el}
 var heroSt=mountStreet('heroStreet',false),finSt=mountStreet('finStreet',false),play=mountStreet('playStreet',true),NARROW=(window.innerWidth||1200)<700;
 addEventListener('resize',function(){var n=(window.innerWidth||1200)<700;if(n===NARROW)return;NARROW=n;heroSt=mountStreet('heroStreet',false);finSt=mountStreet('finStreet',false);play=mountStreet('playStreet',true);if(heroSt)lightUp(heroSt,.62,false);if(finSt)lightUp(finSt,.85,false);stName=null;xpDraw(+($('#xp')||{}).value||0)});
-function lightUp(el,frac,anim){var w=$$('.w',el);var order=w.map(function(_,k){return k}).sort(function(a,b){return ((a*7919)%97)-((b*7919)%97)});
+function lightUp(el,frac,anim){if(el&&el.classList.contains('scene'))return;var w=$$('.w',el);var order=w.map(function(_,k){return k}).sort(function(a,b){return ((a*7919)%97)-((b*7919)%97)});
  var n=Math.round(w.length*frac);order.forEach(function(k,j){var on=j<n;if(!anim)w[k].classList.toggle('lit',on);else if(on)setTimeout(function(){w[k].classList.add('lit')},j*90)})}
 if(heroSt)lightUp(heroSt,.62,!reduce);
 if(finSt){var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lightUp(finSt,.85,!reduce);fo.disconnect()}})},{threshold:.3});fo.observe(finSt)}
 var stName=null;
 function xpDraw(v){var n=$('#xpN');if(n)n.textContent=v;if(!play)return;lightUp(play,Math.min(1,.15+v/2000*.85),false);var last=null;
- ITEMS.forEach(function(t){var g=$('[data-k="'+t[1]+'"]',play);if(!g)return;var on=v>=t[0];g.classList.toggle('show',on);if(on)last=t});
+ ITEMS.forEach(function(t){var on=v>=t[0];$$('[data-k="'+t[1]+'"],[data-st="'+t[1]+'"]',play).forEach(function(g){g.classList.toggle('show',on);g.classList.toggle('sc-off',!on)});if(on)last=t});
  var p=$('#stNew');if(!p)return;var nm=last?(LANG==='en'?last[3]:LANG==='da'?last[4]:last[2]):null;
  if(nm!==stName){stName=nm;p.textContent=nm?'✨ '+nm:(LANG==='en'?EN.st0:LANG==='da'?DA.st0:UK.st0)}}
 var xr=$('#xp');if(xr){xr.addEventListener('input',function(){xpDraw(+xr.value)});xpDraw(0);

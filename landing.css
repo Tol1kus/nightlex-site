@@ -235,3 +235,27 @@ html[data-lang=da] .learner,html[data-lang=da] .dane{display:none}
 .street{height:clamp(170px,22vw,230px)}
 .street.big{height:clamp(260px,34vw,360px)}
 .trust{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+
+/* вулиця з гри (3.12.2026, автор: «як у нас на картинці, гарніші, не квадратні») */
+.street.scene{display:flex;justify-content:center;align-items:flex-end;gap:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.street.scene .sc-t{flex:none;align-self:flex-end;opacity:.9}
+.street.scene .sc-t.mid{opacity:1}
+.street.scene .sc-svg{display:block;width:100%;height:100%}
+.street.scene .sc-off{opacity:0;transition:opacity .5s}
+.street.scene [data-st]{transition:opacity .6s}
+@media (max-width:700px){.street.scene{-webkit-mask-image:none;mask-image:none}.street.big.scene{height:clamp(300px,82vw,360px)}}
+
+/* «Чесно» прибрано (3.12.2026, автор: якщо згодом буде реклама чи підписка — це був би обман); лишилось посилання для данців */
+.sec-sm{padding-top:10px;padding-bottom:clamp(40px,6vw,70px)}
+.trust.only-da{margin-top:14px;grid-template-columns:1fr}
+
+/* сцена з гри: власний розмір шматка, без правил головної гри (.nh-svg absolute 330px) */
+.street.scene .sc-t{position:relative;overflow:hidden}
+.street.scene .sc-t .nh-svg.sc-svg{position:static;inset:auto;width:100%;height:100%}
+
+/* вулиця v3 (3.12.2026): реалістична — вікна світяться градієнтом і м'яким сяйвом */
+.street{height:clamp(220px,30vw,380px)}
+.street.big{height:clamp(320px,42vw,500px)}
+.final .street{height:clamp(220px,28vw,340px)}
+.street .w{fill:url(#xdark);transition:filter .8s}
+.street .w.lit{fill:url(#xwin);filter:drop-shadow(0 0 6px rgba(255,197,107,.85))}
