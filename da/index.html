@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="da" data-accent="rose" data-lang="da"><head>
+<html lang="da" data-lang="da"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>NightLex — dansk for ukrainere, lidt hver dag</title>
 <meta name="description" content="Et sprogspil, hvor ukrainere lærer dansk og engelsk fra A1 til C2. Har du dansk som modersmål? Hjælp os med at tjekke sætningerne.">
-<meta name="theme-color" content="#121115">
+<meta name="theme-color" content="#141127">
 <link rel="icon" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="preload" href="/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin="">
@@ -25,243 +25,174 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="NightLex — et sprogspil for ukrainere">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (браузер)","inLanguage":["da"],"description":"Et spil, hvor ukrainere lærer dansk og amerikansk engelsk fra A1 til C2: nye ord, sætninger, rigtige tekster, dialoger og smart repetition.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Er det gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja — mens vi tester, er alt gratis og uden reklamer."}},{"@type":"Question","name":"Skal jeg oprette en konto?","acceptedAnswer":{"@type":"Answer","text":"Nej. Åbn spillet og lær — dine fremskridt gemmes på din enhed."}},{"@type":"Question","name":"Jeg er helt nybegynder. Passer det til mig?","acceptedAnswer":{"@type":"Answer","text":"Ja. Vælg »helt nybegynder«, og start fra det allerførste ord. Kan du allerede noget, tæller niveautesten de ord, du kender."}},{"@type":"Question","name":"Hvilke sprog kan jeg lære?","acceptedAnswer":{"@type":"Answer","text":"Dansk og amerikansk engelsk med ukrainsk brugerflade. Dansk kan også læres med engelsk brugerflade."}},{"@type":"Question","name":"Hvorfor er indholdet lavet med AI?","acceptedAnswer":{"@type":"Answer","text":"Sådan kunne vi lave tusindvis af ord, sætninger og tekster til alle niveauer. Alt er tjekket igen af AI, og nu tjekker modersmålstalere det linje for linje — vi retter hver fejl."}},{"@type":"Question","name":"Hvor lang tid tager det om dagen?","acceptedAnswer":{"@type":"Answer","text":"Op til 20 minutter i tempoet »Roligt«, op til 30 i »Hurtigt« og op til en time i »Intensivt«. Du kan altid skifte tempo."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (браузер)","inLanguage":["da"],"description":"Et spil, hvor ukrainere lærer dansk og amerikansk engelsk fra A1 til C2: nye ord, sætninger, rigtige tekster, dialoger og smart repetition.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Er det virkelig gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Al grundlæggende læring er gratis, uden reklamer og uden login."}},{"@type":"Question","name":"Hvordan får jeg spillet på telefonen?","acceptedAnswer":{"@type":"Answer","text":"Åbn app.nightlex.com og læg det på hjemmeskærmen: på iPhone — “Del” → “Føj til hjemmeskærm”, på Android — “Installer app”. Det tager 20 sekunder."}},{"@type":"Question","name":"Hvordan kan jeg hjælpe som dansker?","acceptedAnswer":{"@type":"Answer","text":"Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede."}},{"@type":"Question","name":"Hvad sker der med mine svar?","acceptedAnswer":{"@type":"Answer","text":"De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail."}},{"@type":"Question","name":"Hvem tjekker teksterne?","acceptedAnswer":{"@type":"Answer","text":"Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder."}},{"@type":"Question","name":"Hvor lang tid om dagen?","acceptedAnswer":{"@type":"Answer","text":"Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint."}}]}]</script>
 <link rel="stylesheet" href="/landing.css">
 </head>
 <body>
-<div class="sky" aria-hidden="true"><svg id="stars" width="100%" height="100%"></svg><div class="aurora"></div></div>
-
-<div class="nstrip" role="region" aria-label="For modersmålstalere">
- <div class="wrap ns-in">
-  <span class="ns-t" data-t="ns_t">Har du dansk eller engelsk som modersmål? Hjælp os med at tjekke spillets ord — 10 min.</span>
-  <span class="ns-bs"><a class="ns-b" href="https://app.nightlex.com/check.html?lang=da" lang="da"><b>DA</b>Tjek dansken →</a><a class="ns-b en" href="https://app.nightlex.com/check.html?lang=en" lang="en"><b>EN</b>Check the English →</a></span>
- </div>
-</div>
+<div class="sky" aria-hidden="true"><canvas id="stars"></canvas><div class="aur a1"></div><div class="aur a2"></div><div class="moon"></div></div>
 
 <header class="nav" id="nav">
  <div class="wrap nav-in">
   <a class="logo" href="/" aria-label="NightLex"><span>Night</span><span class="lx">Lex</span><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 -9Q1.62 -1.62 9 0Q1.62 1.62 0 9Q-1.62 1.62 -9 0Q-1.62 -1.62 0 -9Z"></path></svg></a>
-  <nav class="links" aria-label="Afsnit"><a href="#try" data-t="n1">Prøv det</a><a href="#how" data-t="n2">Sådan virker det</a><a href="#testers" data-t="n3">Testere</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
+  <nav class="links" aria-label="Afsnit"><a href="#life" data-t="n1">Hverdagen</a><a href="#street" data-t="n2">Gaden</a><a href="#install" data-t="n3">På telefonen</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
   <div class="nav-r">
    <div class="lang" role="group" aria-label="Sidens sprog"><button data-set="uk" aria-pressed="false">UA</button><button data-set="en" aria-pressed="false">EN</button><button data-set="da" aria-pressed="true">DA</button></div>
-   <a class="btn sm main" href="https://app.nightlex.com/" data-t="open">Åbn</a>
+   <a class="btn sm main" href="https://app.nightlex.com/" data-app="" data-t="open">Åbn</a>
   </div>
  </div>
 </header>
 
 <main>
- <section class="hero wrap">
-  <div class="hero-txt">
-   <span class="kick"><i></i><span data-t="kick">Betaversion · A1 → C2</span></span>
-   <h1 data-t="h1" data-html="">Dansk for ukrainere.<br><span class="grad">Lidt hver dag.</span></h1>
-   <p class="lead" data-t="lead">Et sprogspil, hvor ukrainere lærer dansk og engelsk: nye ord, sætninger, tekster og dialoger. Har du dansk som modersmål? Hjælp os med at tjekke sætningerne — knappen øverst på siden.</p>
-   <div class="ctas">
-    <a class="btn main big" href="https://app.nightlex.com/"><span data-t="start">Kom i gang</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-    <a class="btn ghost big" href="#try" data-t="tryit">Prøv det her ↓</a>
-   </div>
-   <ul class="pills" aria-label="Kort fortalt">
-    <li data-t="pl1">Ingen reklamer</li><li data-t="pl2">Ingen sporing</li><li data-t="pl3">Uden login</li><li data-t="pl4">iPhone · Android · PC</li>
-   </ul>
-  </div>
-  <div class="stage" id="stage" aria-hidden="true">
-   <div class="glow"></div>
-   <div class="ph ph-l"><img src="/img/exercise_rose.webp" data-ps="exercise" alt="" width="390" height="844"></div>
-   <div class="ph ph-r"><img src="/img/read_rose.webp" data-ps="read" alt="" width="390" height="844"></div>
-   <div class="ph ph-c"><img src="/img/card_pic_rose.webp" data-ps="card_pic" alt="" width="390" height="844"></div>
-   <div class="chip c1"><b>en kat</b><span data-t="ch1">→ cat</span></div>
-   <div class="chip c2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span data-t="ch2">Rigtigt!</span></div>
-   <div class="chip c3"><b>+15</b><span data-t="ch3">nye ord i dag</span></div>
-  </div>
- </section>
-
- <div class="ticker" aria-hidden="true"><div class="tk-track" id="ticker"></div></div>
-
- <section class="wrap stats" aria-label="NightLex i tal">
-  <div class="stat reveal"><b data-count="10000" data-suf="+">10 000+</b><span data-t="st1">ord og udtryk</span></div>
-  <div class="stat reveal"><b data-count="90" data-suf="+">90+</b><span data-t="st2">tekster at læse</span></div>
-  <div class="stat reveal"><b data-count="60" data-suf="+">60+</b><span data-t="st3">grammatiklektioner</span></div>
-  <div class="stat reveal"><b>A1–C2</b><span data-t="st4">seks niveauer</span></div>
- </section>
-
- <section class="wrap sec" id="try">
-  <div class="sec-head reveal"><span class="eyebrow" data-t="e_try">Prøv det lige her</span><h2 data-t="h_try">Ét minut — og du er i gang med dansk</h2></div>
-  <div class="try reveal">
-   <div class="quiz" id="quiz">
-    <div class="q-top"><span class="tag" data-t="q_tag">Nyt ord · A1</span><span class="q-n" id="qN">1 / 3</span></div>
-    <div class="q-pic"><img id="qPic" src="/img/cat.webp" alt="" width="384" height="384"></div>
-    <div class="q-word" id="qWord" lang="da">en kat</div>
-    <p class="q-ask" data-t="q_ask">Hvad betyder det?</p>
-    <div class="q-opts" id="qOpts"></div>
-    <div class="q-fb" id="qFb" aria-live="polite"></div>
-   </div>
-   <div class="reader">
-    <span class="tag" data-t="r_tag">Læsning · tryk på et ord</span>
-    <p class="rd-text" id="rdText" lang="da"></p>
-    <div class="rd-tip" id="rdTip" aria-live="polite"><span data-t="r_hint">Tryk på et ord for at se oversættelsen.</span></div>
-    <p class="rd-note" data-t="r_note">Sådan læses alle tekster i spillet: hverdagshistorier og tekster om landet, fra A1 til C2.</p>
-   </div>
-  </div>
- </section>
-
- <section class="wrap sec" id="how">
-  <div class="sec-head reveal"><span class="eyebrow" data-t="e_how">Sådan virker det</span><h2 data-t="h_how">Din plan for hver dag</h2></div>
-  <div class="story">
-   <div class="story-ph"><div class="ph sticky"><img id="storyShot" src="/img/pace_rose.webp" alt="" width="390" height="844"></div></div>
-   <ol class="steps">
-    <li class="step" data-shot="pace"><span class="num">01</span><h3 data-t="s1">Vælg niveau og tempo</h3><p data-t="s1p">En kort test viser, hvor du skal starte. Tempoet er dit: 10, 15 eller 20 nye ord om dagen.</p></li>
-    <li class="step" data-shot="home"><span class="num">02</span><h3 data-t="s2">Åbn dagens plan</h3><p data-t="s2p">Repetition, nye ord, øvelser, en tekst eller en dialog. Trin for trin — du skal ikke selv finde ud af, hvad der kommer nu.</p></li>
-    <li class="step" data-shot="card_pic"><span class="num">03</span><h3 data-t="s3">Lær nye ord</h3><p data-t="s3p">Et billede, en eksempelsætning og en naturlig stemme. Swipe til højre — det kan jeg; til venstre — ikke endnu.</p></li>
-    <li class="step" data-shot="exercise"><span class="num">04</span><h3 data-t="s4">Lav en fejl — og forstå den</h3><p data-t="s4p">En kort regel og et eksempel med det samme. Ordet kommer tilbage, præcis når det er tid til at repetere det.</p></li>
-   </ol>
-  </div>
-  <div class="m-strip" aria-hidden="true"><img src="/img/pace_rose.webp" data-ps="pace" alt="" loading="lazy" width="390" height="844"><img src="/img/home_rose.webp" data-ps="home" alt="" loading="lazy" width="390" height="844"><img src="/img/card_pic_rose.webp" data-ps="card_pic" alt="" loading="lazy" width="390" height="844"><img src="/img/exercise_rose.webp" data-ps="exercise" alt="" loading="lazy" width="390" height="844"></div>
- </section>
-
- <section class="wrap sec" id="colors">
-  <div class="colors reveal">
-   <div class="col-txt">
-    <span class="eyebrow" data-t="e_col">En ny farve hver dag</span>
-    <h2 data-t="h_col">Spillet skifter stemning sammen med dig</h2>
-    <p class="sub" data-t="sub_col">Hver dag har sin egen farve: lavendel, salvie, sand eller rosa. Behold din favorit, eller skift til lyst tema om dagen. Prøv selv:</p>
-    <div class="swatches" role="radiogroup" aria-label="Farve">
-     <button class="sw" data-pal="lavender" role="radio" aria-checked="false"><i></i><span data-t="pal1">Lavendel</span></button>
-     <button class="sw" data-pal="sage" role="radio" aria-checked="false"><i></i><span data-t="pal2">Salvie</span></button>
-     <button class="sw" data-pal="sand" role="radio" aria-checked="false"><i></i><span data-t="pal3">Sand</span></button>
-     <button class="sw" data-pal="rose" role="radio" aria-checked="true"><i></i><span data-t="pal4">Rosa</span></button>
+ <section class="hero">
+  <div class="wrap hero-in">
+   <div class="hero-txt">
+    <span class="kick"><i></i><span data-t="kick">Gratis · uden login</span></span>
+    <h1 data-t="h1" data-html="">Hjælp ukrainere<br><span class="grad">med at lære dansk.</span></h1>
+    <p class="lead" data-t="lead">NightLex er et gratis sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, kommunen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.</p>
+    <div class="ctas">
+     <a class="btn main big glow" href="https://app.nightlex.com/check.html?lang=da" data-app="" id="ctaMain"><span data-t="start">Tjek sætninger · 5 min</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+     <a class="btn ghost big" href="https://app.nightlex.com/" id="ctaSec" data-t="sec">Se spillet</a>
     </div>
-    <div class="daynight" role="group" aria-label="Tema"><button data-mode="dark" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg><span data-t="m_dark">Nat</span></button><button data-mode="light" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><span data-t="m_light">Dag</span></button></div>
+    <ul class="pills" aria-label="Kort fortalt">
+     <li data-t="pl1">Gratis</li><li data-t="pl2">Ingen reklamer</li><li data-t="pl3">iPhone og Android</li><li data-t="pl4">Fra begynder til B2</li>
+    </ul>
    </div>
-   <div class="col-ph"><div class="glow"></div><div class="ph"><img id="palShot" src="/img/pal_rose.webp" alt="" width="390" height="844"></div></div>
+   <div class="stage" aria-hidden="true">
+    <div class="halo"></div>
+    <div class="phone"><div class="notch"></div><div class="scr" id="scr">
+     <img src="/img/app/ua_home.jpg" data-shot="home" alt="" class="on" width="390" height="844">
+     <img src="/img/app/ua_light.jpg" data-shot="light" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_kasa.jpg" data-shot="kasa" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_card.jpg" data-shot="card" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_stats.jpg" data-shot="stats" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_talk.jpg" data-shot="talk" alt="" loading="lazy" width="390" height="844">
+    </div></div>
+    <div class="dots" id="dots"></div>
+    <div class="chip c1"><b>halv tre</b><span data-t="ch1">= 2:30</span></div>
+    <div class="chip c2"><i class="spk"></i><span data-t="ch2">Et vindue lyser op</span></div>
+    <div class="chip c3"><b>+15 XP</b><span data-t="ch3">pr. lektion</span></div>
+   </div>
+  </div>
+  <div class="street" id="heroStreet" aria-hidden="true"></div>
+ </section>
+
+ <section class="wrap sec" id="life">
+  <span class="eyebrow" data-t="e_life">Til hverdagen</span>
+  <h2 data-t="h_life">Det, man har brug for i morgen</h2>
+  <p class="sub" data-t="sub_life">Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.</p>
+  <div class="feat">
+   <article class="fc fc-l">
+    <div class="fi lantern"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v2M14 3v2"></path><path d="M8 7h8l1 10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" class="fill"></path><path d="M12 10.5c1.4 1.4 1.4 3 0 4.5-1.4-1.5-1.4-3.1 0-4.5z" class="flame"></path></svg></div>
+    <h3 data-t="f1">Lygten</h3>
+    <p data-t="f1p">Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med store bogstaver på telefonen — eller lad spillet sige den for dig.</p>
+    <button class="demo-say" id="sayDemo" type="button"><span class="w" lang="da">Har I noget mod hovedpine?</span><small data-t="f1s">У вас є щось від головного болю? (ukrainsk)</small><i class="sp"></i></button>
+   </article>
+   <article class="fc fc-k">
+    <div class="fi till"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></div>
+    <h3 data-t="f2">Natkassen</h3>
+    <p data-t="f2p">Priser, klokkeslæt og numre, når du hører dem. Danske tal er svære — her bliver de lette.</p>
+    <div class="flip" id="flip"><span class="fw" lang="da">halvfems</span><span class="eq">=</span><span class="fn">90</span></div>
+   </article>
+   <article class="fc fc-t">
+    <div class="fi talk"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4z"></path><path d="M8 10h8M8 13h5"></path></svg></div>
+    <h3 data-t="f3">Samtale</h3>
+    <p data-t="f3p">Dialoger på en café, hos lægen, på arbejdet. Sig det højt — og gadens vinduer lyser op for hvert rigtigt ord.</p>
+    <div class="chat" id="chat"><p class="b them" lang="da">Hej! Hvad skal det være?</p><p class="b me" lang="da">En kaffe, tak.</p><p class="b them" lang="da">Lille eller stor?</p></div>
+   </article>
   </div>
  </section>
 
- <section class="wrap sec">
-  <div class="sec-head reveal"><span class="eyebrow" data-t="e_feat">Det får du</span><h2 data-t="h_feat">Alt, hvad du skal bruge for at komme til at tale</h2></div>
-  <div class="bento">
-   <div class="tile t-voice reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"></path></svg></div><h3 data-t="f1">Naturlige stemmer</h3><p data-t="f1p">Danske ord, sætninger og tekster læses op af naturligt klingende AI-stemmer. Du kan sætte farten ned.</p><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-   <div class="tile t-fsrs reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg></div><h3 data-t="f2">Smart repetition</h3><p data-t="f2p">FSRS-algoritmen regner ud, hvornår hvert ord skal komme tilbage, så det bliver husket længe.</p><div class="curve" aria-hidden="true"><svg viewBox="0 0 300 70" preserveAspectRatio="none"><path class="cv" d="M0 6 C25 40 40 50 70 56 L70 10 C100 36 120 44 150 48 L150 8 C185 28 210 34 240 38 L240 6 C265 18 285 22 300 24"></path><circle cx="70" cy="10" r="4"></circle><circle cx="150" cy="8" r="4"></circle><circle cx="240" cy="6" r="4"></circle></svg><small data-t="f2c">hver repetition styrker hukommelsen</small></div></div>
-   <div class="tile t-read reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h7a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H4zM20 6h-7v11h7z"></path></svg></div><h3 data-t="f3">Rigtige tekster</h3><p data-t="f3p">Hverdagshistorier og tekster om landet, efter niveau — tryk på et ord, og se oversættelsen.</p></div>
-   <div class="tile t-dlg reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"></path></svg></div><h3 data-t="f4">Dialoger fra hverdagen</h3><p data-t="f4p">Butikken, lægen, kommunen, arbejdet. Du svarer selv og lærer, hvorfor man siger det sådan.</p></div>
-   <div class="tile t-mist reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0 0 12 3z"></path></svg></div><h3 data-t="f5">Fejl forklaret</h3><p data-t="f5p">En kort regel lige efter en fejl. Ord, du laver fejl i, havner i »Mine fejl«.</p></div>
-   <div class="tile t-lv reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V14M10 20V9M16 20V5M22 20H2"></path></svg></div><h3 data-t="f6">Fra A1 til C2</h3><p data-t="f6p">Tusindvis af ord i hverdagsemner, grammatik og tekster til hvert niveau.</p><div class="lvls" aria-hidden="true"><b>A1</b><b>A2</b><b>B1</b><b>B2</b><b>C1</b><b>C2</b></div></div>
+ <section class="sec streetsec" id="street">
+  <div class="wrap">
+   <span class="eyebrow" data-t="e_st">Din gade</span>
+   <h2 data-t="h_st">Hver dag med læring tænder lys i et vindue</h2>
+   <p class="sub" data-t="sub_st">Med XP får natgaden en kat, blomster, lyskæder, lanterner… Træk i skyderen og se den vågne op.</p>
   </div>
- </section>
-
- <section class="wrap sec" id="pace">
-  <div class="pace-box reveal">
-   <div>
-    <span class="eyebrow" data-t="e_pace">Du vælger selv tempoet</span>
-    <h2 data-t="h_pace">Hvor mange ord om dagen?</h2>
-    <div class="seg" role="radiogroup" aria-label="Tempo">
-     <button data-n="10" role="radio" aria-checked="false"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z"></path><path d="M5 19c3-4 6-7 10-9"></path></svg><span data-t="p1">Roligt</span></button>
-     <button data-n="15" role="radio" aria-checked="true"><svg viewBox="0 0 24 24"><path d="M13 3L5 13h6l-1 8 8-10h-6z"></path></svg><span data-t="p2">Hurtigt</span></button>
-     <button data-n="20" role="radio" aria-checked="false"><svg viewBox="0 0 24 24"><path d="M12 21a7 7 0 0 0 7-7c0-4-3-6.5-4-10-2 2-3 3.5-3 6-1-1-1.5-2-1.7-3.3C7.5 8.6 5 11 5 14a7 7 0 0 0 7 7z"></path></svg><span data-t="p3">Intensivt</span></button>
-    </div>
-    <p class="sub small" data-t="pace_note">Du kan altid ændre det i spillets indstillinger.</p>
-   </div>
-   <div class="pace-out" aria-live="polite">
-    <div class="po"><b id="pN">15</b><span data-t="po1">nye ord om dagen</span></div>
-    <div class="po"><b id="pT"><i>до</i>30</b><span data-t="po2">min om dagen</span></div>
-    <div class="po"><b id="pM">≈ 3</b><span data-t="po3">måneder til niveau A1</span></div>
+  <div class="st-box">
+   <div class="street big" id="playStreet" aria-hidden="true"></div>
+   <div class="wrap st-ctl">
+    <label class="xp"><span><b id="xpN">0</b> XP</span><input type="range" id="xp" min="0" max="2000" step="10" value="0" aria-label="XP"></label>
+    <p class="st-new" id="stNew" aria-live="polite" data-t="st0">Træk i skyderen →</p>
    </div>
   </div>
  </section>
 
- <section class="wrap sec">
-  <div class="honest reveal">
-   <span class="eyebrow" data-t="e_hon">Ærligt talt</span>
-   <h2 data-t="h_hon">Vi tester stadig — og det siger vi ligeud</h2>
-   <div class="hon-grid">
-    <div><h3 data-t="h1c">Ingen reklamer og ingen sporing</h3><p data-t="h1cp">Dine fremskridt gemmes på din enhed. Ingen annoncesporing og ingen analyseværktøjer.</p></div>
-    <div><h3 data-t="h2c">Tjekkes nu af modersmålstalere</h3><p data-t="h2cp">Oversættelser, sætninger og tekster er lavet med AI og tjekket igen af AI. Lige nu tjekker modersmålstalere dem.</p></div>
-    <div><h3 data-t="h3c">Har du fundet en fejl?</h3><p data-t="h3cp">I spillet: »Me« → »Report a problem«. Du kan vedhæfte et skærmbillede — vi læser alt.</p></div>
-   </div>
-  </div>
+ <section class="wrap sec learner" id="how">
+  <span class="eyebrow" data-t="e_how">Sådan virker det</span>
+  <h2 data-t="h_how">15 minutter. Tre trin. Hver dag.</h2>
+  <ol class="steps">
+   <li><i>1</i><div><b data-t="s1">Repetition</b><span data-t="s1p">Ordene kommer igen, lige når man er ved at glemme dem.</span></div></li>
+   <li><i>2</i><div><b data-t="s2">Nye ord</b><span data-t="s2p">Et billede, en naturlig stemme og en sætning fra hverdagen — ikke kun en oversættelse.</span></div></li>
+   <li><i>3</i><div><b data-t="s3">Øvelse</b><span data-t="s3p">Byg en sætning, find fejlen, sig det højt — så er dagen klaret.</span></div></li>
+  </ol>
+  <p class="calm" data-t="calm">Uden pres: springer man en dag over, er det helt fint. Man kan også holde pause i 3, 7 eller 14 dage.</p>
  </section>
 
- <section class="wrap sec" id="testers">
-  <div class="sec-head reveal"><span class="eyebrow" data-t="e_tst">For testere</span><h2 data-t="h_tst">Læg NightLex på telefonens hjemmeskærm</h2><p class="sub" data-t="sub_tst">Så åbner spillet som en almindelig app — i fuld skærm og med sit eget ikon. Det tager 20 sekunder.</p></div>
-  <div class="os-tabs reveal" role="tablist">
-   <button role="tab" id="tab-ios" aria-selected="true" aria-controls="pane-ios">iPhone · Safari</button>
-   <button role="tab" id="tab-and" aria-selected="false" aria-controls="pane-and">Android · Chrome</button>
-  </div>
-  <div class="os-pane" id="pane-ios" role="tabpanel" aria-labelledby="tab-ios">
-   <div class="inst">
-    <figure><div class="mini">
-      <div class="m-body m-app"><img src="/img/home_rose.webp" data-ps="home" alt=""></div>
-      <div class="m-tool"><span class="m-url">app.nightlex.com</span><div class="m-icons"><i></i><i></i><i class="hl"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"></path></svg></i><i></i><i></i></div></div>
-     </div><figcaption><b>1</b><span data-t="i1" data-html="">Åbn <u>app.nightlex.com</u> i Safari, og tryk på Del <span class="kbd">⬆︎</span> nederst.</span></figcaption></figure>
-    <figure><div class="mini">
-      <div class="m-body m-app m-dim"><img src="/img/home_rose.webp" data-ps="home" alt=""></div>
-      <div class="m-sheet"><div class="ms-head"><img src="/icon-180.png" alt=""><span>NightLex</span></div><div class="ms-row"><span data-t="ms1">Kopiér</span></div><div class="ms-row"><span data-t="ms2">Tilføj bogmærke</span></div><div class="ms-row hl"><span data-t="ms3">Føj til hjemmeskærm</span><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"></rect><path d="M12 8v8M8 12h8"></path></svg></div><div class="ms-row"><span data-t="ms4">Udskriv</span></div></div>
-     </div><figcaption><b>2</b><span data-t="i2">Rul ned, vælg »Føj til hjemmeskærm« og derefter »Tilføj«.</span></figcaption></figure>
-    <figure><div class="mini m-home">
-      <div class="hs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="nx"><img src="/icon-180.png" alt=""><span>NightLex</span></i><i></i><i></i><i></i><i></i></div>
-     </div><figcaption><b>3</b><span data-t="i3">Færdig! NightLex-ikonet ligger på skærmen — åbn det derfra hver dag.</span></figcaption></figure>
-   </div>
-  </div>
-  <div class="os-pane" id="pane-and" role="tabpanel" aria-labelledby="tab-and" hidden="">
-   <div class="inst">
-    <figure><div class="mini">
-      <div class="m-chrome"><span class="m-url">app.nightlex.com</span><i class="hl dots"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg></i></div>
-      <div class="m-body m-app"><img src="/img/home_rose.webp" data-ps="home" alt=""></div>
-     </div><figcaption><b>1</b><span data-t="a1" data-html="">Åbn <u>app.nightlex.com</u> i Chrome, og tryk på menuen <span class="kbd">⋮</span> øverst til højre.</span></figcaption></figure>
-    <figure><div class="mini">
-      <div class="m-chrome"><span class="m-url">app.nightlex.com</span><i class="dots"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg></i></div>
-      <div class="m-body m-app m-dim"><img src="/img/home_rose.webp" data-ps="home" alt=""></div>
-      <div class="m-menu"><div class="ms-row"><span data-t="am1">Ny fane</span></div><div class="ms-row"><span data-t="am2">Historik</span></div><div class="ms-row hl"><span data-t="am3">Føj til startskærm</span></div><div class="ms-row"><span data-t="am4">Indstillinger</span></div></div>
-     </div><figcaption><b>2</b><span data-t="a2">Vælg »Føj til startskærm« (eller »Installer app«) og derefter »Tilføj«.</span></figcaption></figure>
-    <figure><div class="mini m-home">
-      <div class="hs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="nx"><img src="/icon-180.png" alt=""><span>NightLex</span></i><i></i><i></i><i></i><i></i></div>
-     </div><figcaption><b>3</b><span data-t="a3">Færdig! Åbn NightLex fra startskærmen.</span></figcaption></figure>
-   </div>
-  </div>
-  <p class="note-c" data-t="inst_note">Navnene i menuen kan variere lidt fra telefon til telefon.</p>
-  <div class="tst-links reveal">
-   <a class="tl" href="https://app.nightlex.com/test.html"><b data-t="tl1">Vejledning til testere →</b><span data-t="tl1p">En plan for 7 dage, et kort spørgeskema, sådan sender du et skærmbillede</span></a>
-   <a class="tl" href="https://app.nightlex.com/check.html"><b data-t="tl2">Har du dansk eller engelsk som modersmål? →</b><span data-t="tl2p">Hjælp os med at tjekke sætninger — 10 minutter, svarene gemmes automatisk</span></a>
-  </div>
+ <section class="wrap sec learner" id="install">
+  <span class="eyebrow" data-t="e_in">På telefonen på 20 sekunder</span>
+  <h2 data-t="h_in">Læg NightLex på hjemmeskærmen</h2>
+  <p class="sub" data-t="sub_in">Uden App Store og Google Play: spillet åbner som en almindelig app — i fuld skærm, med ikon.</p>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-os="ios">iPhone · Safari</button><button role="tab" aria-selected="false" data-os="and">Android · Chrome</button></div>
+  <ol class="inst" data-os="ios">
+   <li><span class="ph-mini"><b>app.nightlex.com</b></span><b data-t="i1">Åbn app.nightlex.com i Safari</b></li>
+   <li><span class="ph-mini share"><i class="ico-share"></i></span><b data-t="i2">Tryk på “Del” nederst</b></li>
+   <li><span class="ph-mini add"><i class="ico-plus"></i></span><b data-t="i3">Vælg “Føj til hjemmeskærm” → “Tilføj”</b></li>
+  </ol>
+  <ol class="inst" data-os="and" hidden="">
+   <li><span class="ph-mini"><b>app.nightlex.com</b></span><b data-t="a1">Åbn app.nightlex.com i Chrome</b></li>
+   <li><span class="ph-mini menu"><i class="ico-dots"></i></span><b data-t="a2">Tryk på ⋮ øverst til højre</b></li>
+   <li><span class="ph-mini add"><i class="ico-plus"></i></span><b data-t="a3">Vælg “Føj til startskærm”</b></li>
+  </ol>
+  <p class="note" data-t="inst_note">Tip: på iPhone gemmes dine fremskridt bedst, når spillet ligger på hjemmeskærmen.</p>
  </section>
 
- <section class="wrap sec" id="about">
-  <div class="about reveal">
-   <span class="eyebrow" data-t="e_ab">Hvem står bag NightLex</span>
-   <h2 data-t="h_ab">Et uafhængigt projekt for dem, der vil lære sproget for alvor</h2>
-   <p class="sub" data-t="p_ab">NightLex er et lille uafhængigt projekt: ingen investorer, ingen reklamer, intet salg af data. Vi laver et spil, der gør det let for ukrainere at lære dansk og engelsk hver dag — med forklaringer på deres eget sprog, rigtige tekster og et tempo, de selv vælger. Skriv til os direkte fra spillet: »Me« → »Report a problem«.</p>
-   <a class="ab-link" href="/da/privacy.html" data-t="ab_priv">Sådan behandler vi dine data →</a>
+ <section class="wrap sec" id="trust">
+  <span class="eyebrow" data-t="e_tr">Ærligt</span>
+  <h2 data-t="h_tr">Vi laver det for mennesker, ikke for reklamer</h2>
+  <div class="trust">
+   <div class="tc"><b data-t="t1">Gratis</b><span data-t="t1p">Al grundlæggende læring er gratis. Ingen reklamer, uden login.</span></div>
+   <div class="tc"><b data-t="t2">Dine data er dine</b><span data-t="t2p">Elevernes fremskridt bliver på deres telefon. Vi sporer ingen.</span></div>
+   <div class="tc"><b data-t="t3">Ærligt om teksterne</b><span data-t="t3p">Ord og sætninger er skrevet af AI. Danskere er begyndt at tjekke dem — og vi retter hver fejl, de finder. Måske også dig?</span></div>
+   <div class="tc only-da"><b data-t="t4">Hvem står bag — og hvad sker der med mine svar?</b><span data-t="t4p">NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på vores server i EU (api.nightlex.com) uden navn, hvis du ikke selv skriver det, og bruges kun til at rette sætningerne.</span></div>
   </div>
+  <a class="dane" href="/da/">
+   <span class="flag" aria-hidden="true"></span>
+   <span><b data-t="dn">Er du dansker? Hjælp os med at tjekke sætningerne</b><small data-t="dnp">5 minutter · uden login · dine svar gemmes på vores server</small></span>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+  </a>
  </section>
 
  <section class="wrap sec" id="faq">
-  <div class="sec-head reveal"><span class="eyebrow" data-t="e_faq">Spørgsmål</span><h2 data-t="h_faq">Det, folk tit spørger om</h2></div>
-  <div class="faq reveal">
-   <details><summary data-t="q1">Er det gratis?</summary><p data-t="a1x">Ja — mens vi tester, er alt gratis og uden reklamer.</p></details>
-   <details><summary data-t="q2">Skal jeg oprette en konto?</summary><p data-t="a2x">Nej. Åbn spillet og lær — dine fremskridt gemmes på din enhed.</p></details>
-   <details><summary data-t="q3">Jeg er helt nybegynder. Passer det til mig?</summary><p data-t="a3x">Ja. Vælg »helt nybegynder«, og start fra det allerførste ord. Kan du allerede noget, tæller niveautesten de ord, du kender.</p></details>
-   <details><summary data-t="q4">Hvilke sprog kan jeg lære?</summary><p data-t="a4x">Dansk og amerikansk engelsk med ukrainsk brugerflade. Dansk kan også læres med engelsk brugerflade.</p></details>
-   <details><summary data-t="q5">Hvorfor er indholdet lavet med AI?</summary><p data-t="a5x">Sådan kunne vi lave tusindvis af ord, sætninger og tekster til alle niveauer. Alt er tjekket igen af AI, og nu tjekker modersmålstalere det linje for linje — vi retter hver fejl.</p></details>
-   <details><summary data-t="q6">Hvor lang tid tager det om dagen?</summary><p data-t="a6x">Op til 20 minutter i tempoet »Roligt«, op til 30 i »Hurtigt« og op til en time i »Intensivt«. Du kan altid skifte tempo.</p></details>
+  <span class="eyebrow" data-t="e_faq">Spørgsmål</span>
+  <h2 data-t="h_faq">Det spørger folk tit om</h2>
+  <div class="faq">
+   <details><summary data-t="q1">Er det virkelig gratis?</summary><p data-t="a1x">Ja. Al grundlæggende læring er gratis, uden reklamer og uden login.</p></details>
+   <details><summary data-t="q2">Hvordan får jeg spillet på telefonen?</summary><p data-t="a2x">Åbn app.nightlex.com og læg det på hjemmeskærmen: på iPhone — “Del” → “Føj til hjemmeskærm”, på Android — “Installer app”. Det tager 20 sekunder.</p></details>
+   <details><summary data-t="q3">Hvordan kan jeg hjælpe som dansker?</summary><p data-t="a3x">Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede.</p></details>
+   <details><summary data-t="q4">Hvad sker der med mine svar?</summary><p data-t="a4x">De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail.</p></details>
+   <details><summary data-t="q5">Hvem tjekker teksterne?</summary><p data-t="a5x">Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder.</p></details>
+   <details><summary data-t="q6">Hvor lang tid om dagen?</summary><p data-t="a6x">Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint.</p></details>
   </div>
  </section>
 
- <section class="wrap">
-  <div class="final reveal">
-   <h2 data-t="h_final" data-html="">Dit første ord —<br><span class="grad">i aften.</span></h2>
-   <p class="sub" data-t="sub_final">Start med niveautesten eller med dit allerførste ord.</p>
-   <a class="btn main big" href="https://app.nightlex.com/"><span data-t="start">Kom i gang</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+ <section class="final">
+  <div class="wrap fin-in">
+   <h2 data-t="h_final" data-html="">Hjælp en ukrainsk nabo<br><span class="grad">med dansken i aften.</span></h2>
+   <a class="btn main big glow" href="https://app.nightlex.com/check.html?lang=da" data-app=""><span data-t="start2">Tjek sætninger · 5 min</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+   <p class="fin-s" data-t="fin_s">Gratis · ingen login · 5 minutter</p>
   </div>
+  <div class="street" id="finStreet" aria-hidden="true"></div>
  </section>
 </main>
 
-<footer>
- <div class="wrap foot">
-  <a class="logo sm" href="/" aria-label="NightLex"><span>Night</span><span class="lx">Lex</span></a>
-  <nav><a href="https://app.nightlex.com/test.html" data-t="ft1">For testere</a><a href="https://app.nightlex.com/check.html" data-t="ft2">Tjek af modersmålstalere</a><a href="/da/privacy.html" data-t="ft4">Privatliv</a><a href="/da/credits.html" data-t="ft3">Kilder og licenser</a></nav>
-  <span class="copy">© 2026 NightLex</span>
+<footer class="foot">
+ <div class="wrap foot-in">
+  <span class="logo sm"><span>Night</span><span class="lx">Lex</span></span>
+  <nav><a href="/da/privacy.html" data-t="ft1">Privatliv</a><a href="/da/credits.html" data-t="ft2">Kilder og licenser</a><a href="https://app.nightlex.com/check.html" data-t="ft3">Tjek af modersmålstalere</a><a href="https://www.instagram.com/nightlex.ua/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@nightlex.ua" rel="noopener">TikTok</a></nav>
+  <small>© 2026 NightLex</small>
  </div>
 </footer>
-<a class="m-cta btn main" id="mCta" href="https://app.nightlex.com/"><span data-t="start">Kom i gang</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<script src="/landing.js"></script>
+<script src="/landing.js" defer=""></script>
 
 
 </body></html>
