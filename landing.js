@@ -36,6 +36,7 @@ q2:'How do I put the game on my phone?',a2x:'Open app.nightlex.com and add it to
 q3:'I’m a complete beginner. Is it for me?',a3x:'Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start.',
 q4:'Where is my progress stored?',a4x:'On your phone. We do not ask for your email and do not track you. Add the game to your home screen — progress is safer there.',
 q5:'Who checks the texts?',a5x:'Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game.',
+q7:'How much does it cost?',a7x:'Right now the game is open to everyone — no payment, no sign-up. Later we’ll add NightLex Plus with AI features, and the core learning will stay open.',
 q6:'How much time a day?',a6x:'You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a break.',
 h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'No sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licenses',ft3:'Native speaker check'};
@@ -67,6 +68,7 @@ q2:'Hvordan får jeg spillet på telefonen?',a2x:'Åbn app.nightlex.com og læg 
 q3:'Hvordan kan jeg hjælpe som dansker?',a3x:'Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede.',
 q4:'Hvad sker der med mine svar?',a4x:'De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail.',
 q5:'Hvem tjekker teksterne?',a5x:'Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder.',
+q7:'Hvad koster det?',a7x:'Lige nu er spillet åbent for alle — uden betaling og uden tilmelding. Senere kommer NightLex Plus med AI-funktioner, og selve læringen forbliver åben.',
 q6:'Hvor lang tid om dagen?',a6x:'Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint.',
 h_final:'Hjælp en ukrainsk nabo<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Uden login · 5 minutter',
 ft1:'Privatliv',ft2:'Kilder og licenser',ft3:'Sprogtjek for dansktalende'};
