@@ -320,3 +320,12 @@ html[data-lang=da] .learner,html[data-lang=da] .dane{display:none}
 }
 @media (prefers-reduced-motion:reduce){.ch-phone,.ch-tx,.ch-chip,.ch-halo{transition:none!important;animation:none!important}.ch .shine{display:none}}
 .ch-phone .scr img{position:static!important;opacity:1!important;transform:none!important;visibility:visible!important}
+/* 4.12.2026 (колеги, лендінг): шапка щільніша — заголовки під нею не просвічують */
+.nav.on{background:rgba(18,15,36,.94)!important;backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
+/* друга дія — посилання, не друга велика кнопка (одна головна дія на першому екрані) */
+.cta-link{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--mut);font-weight:700;text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:5px}
+.cta-link:hover{color:#fff}
+/* «дотик» на значках встановлення — кружечок лише блимає (не стоїть сірою плямою) */
+.ph-mini.share::after,.ph-mini.add::after,.ph-mini.menu::after{opacity:0;animation:tap2 2.4s ease-in-out infinite!important}
+@keyframes tap2{0%,55%,100%{opacity:0;transform:scale(1.2)}70%{opacity:.9;transform:scale(.8)}85%{opacity:0;transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.ph-mini.share::after,.ph-mini.add::after,.ph-mini.menu::after{animation:none!important;opacity:0}}
