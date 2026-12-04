@@ -34,7 +34,7 @@
 <header class="nav" id="nav">
  <div class="wrap nav-in">
   <a class="logo" href="/" aria-label="NightLex"><span>Night</span><span class="lx">Lex</span><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 -9Q1.62 -1.62 9 0Q1.62 1.62 0 9Q-1.62 1.62 -9 0Q-1.62 -1.62 0 -9Z"></path></svg></a>
-  <nav class="links" aria-label="Afsnit"><a href="#life" data-t="n1">Hverdagen</a><a href="#street" data-t="n2">Gaden</a><a href="#install" class="learner" data-t="n3">På telefonen</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
+  <nav class="links" aria-label="Afsnit"><a href="#tour" data-t="n1">Sådan ser det ud</a><a href="#install" class="learner" data-t="n3">På telefonen</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
   <div class="nav-r">
    <div class="lang" role="group" aria-label="Sidens sprog"><button data-set="uk" aria-pressed="false">UA</button><button data-set="en" aria-pressed="false">EN</button><button data-set="da" aria-pressed="true">DA</button></div>
    <a class="btn sm main" href="https://app.nightlex.com/" data-app="" data-t="open">Åbn</a>
@@ -48,7 +48,7 @@
    <div class="hero-txt">
     <span class="kick"><i></i><span data-t="kick">Uden login · 5 minutter</span></span>
     <h1 data-t="h1" data-html="">Hjælp ukrainere<br><span class="grad">med at lære dansk.</span></h1>
-    <p class="lead" data-t="lead">NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, kommunen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.</p>
+    <p class="lead" data-t="lead">NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.</p>
     <div class="ctas">
      <a class="btn main big glow" href="https://app.nightlex.com/check.html?lang=da" data-app="" id="ctaMain"><span data-t="start">Tjek sætninger · 5 min</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
      <a class="btn ghost big" href="https://app.nightlex.com/" id="ctaSec" data-t="sec">Se spillet</a>
@@ -76,44 +76,37 @@
   <div class="street" id="heroStreet" aria-hidden="true"></div>
  </section>
 
- <section class="wrap sec" id="life">
-  <span class="eyebrow" data-t="e_life">Til hverdagen</span>
-  <h2 data-t="h_life">Det, man har brug for i morgen</h2>
-  <p class="sub" data-t="sub_life">Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.</p>
-  <div class="feat">
-   <article class="fc fc-l">
-    <div class="fi lantern"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v2M14 3v2"></path><path d="M8 7h8l1 10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" class="fill"></path><path d="M12 10.5c1.4 1.4 1.4 3 0 4.5-1.4-1.5-1.4-3.1 0-4.5z" class="flame"></path></svg></div>
-    <h3 data-t="f1">Lygten</h3>
-    <p data-t="f1p">Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med stor skrift på telefonen — eller lad spillet sige den for dig.</p>
-    <button class="demo-say" id="sayDemo" type="button"><span class="w" lang="da">Har I noget mod hovedpine?</span><small data-t="f1s">У вас є щось від головного болю? (ukrainsk)</small><i class="sp"></i></button>
-   </article>
-   <article class="fc fc-k">
-    <div class="fi till"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></div>
-    <h3 data-t="f2">Natkassen</h3>
-    <p data-t="f2p">Forstå priser, klokkeslæt og numre, når de bliver sagt. Danske tal er svære — her bliver de lette.</p>
-    <div class="flip" id="flip"><span class="fw" lang="da">halvfems</span><span class="eq">=</span><span class="fn">90</span></div>
-   </article>
-   <article class="fc fc-t">
-    <div class="fi talk"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4z"></path><path d="M8 10h8M8 13h5"></path></svg></div>
-    <h3 data-t="f3">Samtale</h3>
-    <p data-t="f3p">Dialoger på en café, hos lægen, på arbejdet. Sig det højt — og gadens vinduer lyser op for hvert rigtigt ord.</p>
-    <div class="chat" id="chat"><p class="b them" lang="da">Hej! Hvad skal det være?</p><p class="b me" lang="da">En kaffe, tak.</p><p class="b them" lang="da">Lille eller stor?</p></div>
-   </article>
-  </div>
- </section>
-
- <section class="sec streetsec" id="street">
-  <div class="wrap">
-   <span class="eyebrow" data-t="e_st">Din gade</span>
-   <h2 data-t="h_st">Hver dag, du lærer, tænder lys i et vindue</h2>
-   <p class="sub" data-t="sub_st">Med XP får natgaden en kat, blomster, lyskæder, lanterner… Træk i skyderen og se den komme til live.</p>
-  </div>
-  <div class="st-box">
-   <div class="street big" id="playStreet" aria-hidden="true"></div>
-   <div class="wrap st-ctl">
-    <label class="xp"><span><b id="xpN">0</b> XP</span><input type="range" id="xp" min="0" max="12" step="1" value="0" aria-label="XP"></label>
-    <p class="st-new" id="stNew" aria-live="polite" data-t="st0">Træk i skyderen →</p>
-   </div>
+ <section class="sec tour" id="tour">
+  <div class="wrap tour-hd"><span class="eyebrow" data-t="e_tour">Sådan ser det ud</span><h2 data-t="h_tour">Syv skærme — så kender du hele spillet</h2><p class="sub" data-t="sub_tour">Scroll: hver skærm tænder endnu et vindue.</p></div>
+  <div class="wrap tour-list">
+ <article class="ch l" data-n="1">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_home.jpg" data-shot="home" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g1c">Trin 1 af 3 · ca. 6 min</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>01</b><span data-t="g1e">Hver aften</span></span><h3 data-t="g1h">Din aften — 3 trin</h3><p data-t="g1p">Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 15 minutter, og et vindue på din gade tændes.</p></div>
+ </article>
+ <article class="ch r" data-n="2">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_card.jpg" data-shot="card" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">en pige</b> <span data-t="g2c">= pige</span></span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>02</b><span data-t="g2e">Ord</span></span><h3 data-t="g2h">Hvert ord med billede og lyd</h3><p data-t="g2p">En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.</p></div>
+ </article>
+ <article class="ch l" data-n="3">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_talk.jpg" data-shot="talk" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">En kaffe, tak.</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>03</b><span data-t="g3e">Samtale</span></span><h3 data-t="g3h">Dialoger som i virkeligheden</h3><p data-t="g3p">Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.</p><div class="chat" id="chat"><p class="b them" lang="da">Hej! Hvad skal det være?</p><p class="b me" lang="da">En kaffe, tak.</p><p class="b them" lang="da">Lille eller stor?</p></div></div>
+ </article>
+ <article class="ch r" data-n="4">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_light.jpg" data-shot="light" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g4c">Vis med stor skrift</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>04</b><span data-t="g4e">Lommelygten</span></span><h3 data-t="g4h">Vis telefonen på apoteket</h3><p data-t="g4p">Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.</p><button class="demo-say" id="sayDemo" type="button"><span class="w" lang="da">Har I noget mod hovedpine?</span><small data-t="f1s">У вас є щось від головного болю? (ukrainsk)</small><i class="sp"></i></button></div>
+ </article>
+ <article class="ch l" data-n="5">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_kasa.jpg" data-shot="kasa" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">halv tre</b> = 2:30</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>05</b><span data-t="g5e">Natkiosken</span></span><h3 data-t="g5h">Priser og klokkeslæt på gehør</h3><p data-t="g5p">»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.</p><div class="flip" id="flip"><span class="fw" lang="da">halvfems</span><span class="eq">=</span><span class="fn">90</span></div></div>
+ </article>
+ <article class="ch r" data-n="6">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_week.jpg" data-shot="week" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">Hvordan går det?</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>06</b><span data-t="g6e">Din uge</span></span><h3 data-t="g6h">Se, hvad du allerede kan sige</h3><p data-t="g6p">Ikke bare tal: de sætninger, man har lært i denne uge, med lyd. Sprang man en dag over? Helt fint.</p></div>
+ </article>
+ <article class="ch l" data-n="7">
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_ach.jpg" data-shot="ach" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g7c">4 af 18 åbnet</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>07</b><span data-t="g7e">Præstationer</span></span><h3 data-t="g7h">For det, man har gjort — uden pres</h3><p data-t="g7p">Medaljer for ord, dage med læring og samtaler. I vilkårlig rækkefølge, uden streaks og dårlig samvittighed.</p></div>
+ </article>
   </div>
  </section>
 

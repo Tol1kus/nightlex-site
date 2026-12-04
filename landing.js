@@ -8,9 +8,9 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').mat
 function $(s,c){return (c||doc).querySelector(s)}function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s))}
 
 /* ---------- мова ---------- */
-var EN={n1:'Real life',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Open',kick:'For newcomers in Denmark',
+var EN={e_tour:'How it looks',h_tour:'Seven screens — and you know the whole game',sub_tour:'Scroll: every screen lights one more window.',g1e:'Every evening',g1h:'Your evening — 3 steps',g1p:'Review → new words → practice. One pink button leads the way: 15 minutes, and a window on your street lights up.',g1c:'Step 1 of 3 · ~6 min',g2e:'Words',g2h:'Every word with a picture and a voice',g2p:'A drawing, an example and real pronunciation. Each word comes back right when you start to forget it.',g2c:'= girl',g3e:'Conversation',g3h:'Dialogues like real life',g3p:'Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.',g4e:'Lantern',g4h:'Show your phone at the pharmacy',g4p:'Phrases for the pharmacy, doctor, school and 112. In big letters — or the game says it for you. Keep your own in “My phrases”.',g4c:'Show in big letters',g5e:'Late-night shop',g5h:'Prices and times by ear',g5p:'“halvfems” is 90, “halv tre” is 2:30. Danish numbers are tricky — here they finally click.',g6e:'Your week',g6h:'See what you can already say',g6p:'Not just numbers: the phrases you learned this week, with sound. Missed a day? That’s fine.',g7e:'Achievements',g7h:'For what you did — no pressure',g7p:'Medals for words, days of learning and conversations. Any order, no streaks, no guilt.',g7c:'4 of 18 unlocked',n1:'How it looks',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Open',kick:'For newcomers in Denmark',
 h1:'Learn Danish<br><span class="grad">for real life in Denmark.</span>',
-lead:'The pharmacy, the doctor, the kommune, work — learn exactly what you’ll need tomorrow. 15 minutes a day, and your street at night comes alive day by day.',
+lead:'The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 15 minutes a day, and your street at night comes alive day by day.',
 start:'Start learning',sec:'How to add it to your phone',pl1:'No sign-up',pl2:'15 min a day',pl3:'iPhone & Android',pl4:'Beginner to B2',
 ch1:'= 2:30',ch2:'A window lit up',ch3:'per answer',
 e_life:'For real life',h_life:'What you need tomorrow',sub_life:'Not “the cat is on the table” — the phrases and numbers you meet every day in Denmark.',
@@ -40,9 +40,9 @@ q7:'How much does it cost?',a7x:'Right now the game is open to everyone — no p
 q6:'How much time a day?',a6x:'You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a break.',
 h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'No sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licenses',ft3:'Native speaker check'};
-var DA={n1:'Hverdagen',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Åbn',kick:'Uden login · 5 minutter',
+var DA={e_tour:'Sådan ser det ud',h_tour:'Syv skærme — så kender du hele spillet',sub_tour:'Scroll: hver skærm tænder endnu et vindue.',g1e:'Hver aften',g1h:'Din aften — 3 trin',g1p:'Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 15 minutter, og et vindue på din gade tændes.',g1c:'Trin 1 af 3 · ca. 6 min',g2e:'Ord',g2h:'Hvert ord med billede og lyd',g2p:'En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.',g2c:'= pige',g3e:'Samtale',g3h:'Dialoger som i virkeligheden',g3p:'Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.',g4e:'Lommelygten',g4h:'Vis telefonen på apoteket',g4p:'Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.',g4c:'Vis med stor skrift',g5e:'Natkiosken',g5h:'Priser og klokkeslæt på gehør',g5p:'»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.',g6e:'Din uge',g6h:'Se, hvad du allerede kan sige',g6p:'Ikke bare tal: de sætninger, man har lært i denne uge, med lyd. Sprang man en dag over? Helt fint.',g7e:'Præstationer',g7h:'For det, man har gjort — uden pres',g7p:'Medaljer for ord, dage med læring og samtaler. I vilkårlig rækkefølge, uden streaks og dårlig samvittighed.',g7c:'4 af 18 åbnet',n1:'Sådan ser det ud',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Åbn',kick:'Uden login · 5 minutter',
 h1:'Hjælp ukrainere<br><span class="grad">med at lære dansk.</span>',
-lead:'NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, kommunen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
+lead:'NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
 start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Uden login',pl2:'15 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
 ch1:'= 2:30',ch2:'Et vindue lyser op',ch3:'pr. svar',
 e_life:'Til hverdagen',h_life:'Det, man har brug for i morgen',sub_life:'Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.',
@@ -83,7 +83,7 @@ function setLang(l){LANG=l;var d=l==='en'?EN:l==='da'?DA:UK;root.lang=l;root.set
  $$('[data-app]').forEach(function(a){a.href=withFrom(APP)});
  var m=$('#ctaMain'),s=$('#ctaSec'),f=$('.final [data-app]');
  if(l==='da'){if(m)m.href=CHECK;if(f)f.href=CHECK;if(s)s.href=withFrom(APP)}else if(s)s.href='#install';
- var pre=l==='en'?'en':'ua';$$('#scr img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.jpg'});
+ var pre=l==='en'?'en':'ua';$$('#scr img,.ch-phone img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.jpg'});
  stName=null;xpDraw(+($('#xp')||{}).value||0)}
 $$('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-set');var p=l==='uk'?'/':'/'+l+'/';
  if(location.pathname!==p){location.href=p+(location.search||'');return}setLang(l)})});
@@ -200,3 +200,19 @@ $$('.tabs button').forEach(function(b){b.addEventListener('click',function(){var
 
 setLang(LANG);
 })();
+
+/* 4.12.2026: мітка джерела з відео (?src=tt / ig / … або utm_source) іде далі в гру — щоб в адмінці «Повернення» було видно, яке відео приводить людей, що повертаються. Без імен і без cookie. */
+(function(){try{var q=new URLSearchParams(location.search),s=(q.get('src')||q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,20);if(!s)return;
+  document.querySelectorAll('a[href^="https://app.nightlex.com/"]').forEach(function(a){if(/check\.html/.test(a.href))return;var u=new URL(a.href);u.searchParams.set('src',s);a.href=u.toString()})}catch(e){}})();
+
+/* 4.12.2026 (автор: «більше екранів з телефоном, щоб кожен щось розповідав» + «анімацію, щоб було вау»): 7 глав.
+   Глава заходить у кадр → номер-віконце засвічується, телефон виринає з 3D-нахилу, сяйво розгорається, відблиск пробігає екраном, бульбашка вискакує.
+   Під час прокрутки телефон трохи «пливе» (паралакс). prefers-reduced-motion — усе одразу, без руху. */
+(function(){try{var L=[].slice.call(document.querySelectorAll('.tour .ch'));if(!L.length)return;
+  var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(red||!('IntersectionObserver' in window)){L.forEach(function(c){c.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.28,rootMargin:'0px 0px -8% 0px'});
+  L.forEach(function(c){io.observe(c)});
+  var tick=false;function par(){tick=false;var vh=innerHeight;L.forEach(function(c){var r=c.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;
+    var k=((r.top+r.height/2)-vh/2)/vh;c.style.setProperty('--py',(k*-36).toFixed(1)+'px');c.style.setProperty('--ry',(k*(c.classList.contains('r')?-7:7)).toFixed(2)+'deg')})}
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}catch(e){}})();
