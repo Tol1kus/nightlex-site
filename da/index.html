@@ -25,7 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="NightLex — et sprogspil for ukrainere">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (браузер)","inLanguage":["da"],"description":"Et spil, hvor ukrainere lærer dansk og amerikansk engelsk til hverdagen: nye ord, sætninger, rigtige tekster, dialoger og smart repetition."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Skal jeg oprette en konto?","acceptedAnswer":{"@type":"Answer","text":"Nej. Du åbner tjeksiden og går i gang — uden e-mail og adgangskode."}},{"@type":"Question","name":"Hvordan får jeg spillet på telefonen?","acceptedAnswer":{"@type":"Answer","text":"Åbn app.nightlex.com og læg det på hjemmeskærmen: på iPhone — “Del” → “Føj til hjemmeskærm”, på Android — “Installer app”. Det tager 20 sekunder."}},{"@type":"Question","name":"Hvordan kan jeg hjælpe som dansker?","acceptedAnswer":{"@type":"Answer","text":"Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede."}},{"@type":"Question","name":"Hvad sker der med mine svar?","acceptedAnswer":{"@type":"Answer","text":"De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail."}},{"@type":"Question","name":"Hvem tjekker teksterne?","acceptedAnswer":{"@type":"Answer","text":"Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder."}},{"@type":"Question","name":"Hvor lang tid om dagen?","acceptedAnswer":{"@type":"Answer","text":"Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (browser)","inLanguage":["da"],"description":"Et spil, hvor ukrainere lærer dansk og amerikansk engelsk til hverdagen: nye ord, sætninger, rigtige tekster, dialoger og smart repetition."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Skal jeg oprette en konto?","acceptedAnswer":{"@type":"Answer","text":"Nej. Du åbner tjeksiden og går i gang — uden e-mail og adgangskode."}},{"@type":"Question","name":"Hvordan får jeg spillet på telefonen?","acceptedAnswer":{"@type":"Answer","text":"Åbn app.nightlex.com og læg det på hjemmeskærmen: på iPhone — “Del” → “Føj til hjemmeskærm”, på Android — “Installer app”. Det tager 20 sekunder."}},{"@type":"Question","name":"Hvordan kan jeg hjælpe som dansker?","acceptedAnswer":{"@type":"Answer","text":"Åbn tjeksiden, læs korte sætninger og tryk “Korrekt”, “Unaturligt” eller skriv en bedre version. 5 minutter hjælper allerede."}},{"@type":"Question","name":"Hvad sker der med mine svar?","acceptedAnswer":{"@type":"Answer","text":"De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail."}},{"@type":"Question","name":"Hvem tjekker teksterne?","acceptedAnswer":{"@type":"Answer","text":"Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder."}},{"@type":"Question","name":"Hvor lang tid om dagen?","acceptedAnswer":{"@type":"Answer","text":"Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint."}}]}]</script>
 <link rel="stylesheet" href="/landing.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
 <header class="nav" id="nav">
  <div class="wrap nav-in">
   <a class="logo" href="/" aria-label="NightLex"><span>Night</span><span class="lx">Lex</span><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 -9Q1.62 -1.62 9 0Q1.62 1.62 0 9Q-1.62 1.62 -9 0Q-1.62 -1.62 0 -9Z"></path></svg></a>
-  <nav class="links" aria-label="Afsnit"><a href="#life" data-t="n1">Hverdagen</a><a href="#street" data-t="n2">Gaden</a><a href="#install" data-t="n3">På telefonen</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
+  <nav class="links" aria-label="Afsnit"><a href="#life" data-t="n1">Hverdagen</a><a href="#street" data-t="n2">Gaden</a><a href="#install" class="learner" data-t="n3">På telefonen</a><a href="#faq" data-t="n4">Spørgsmål</a></nav>
   <div class="nav-r">
    <div class="lang" role="group" aria-label="Sidens sprog"><button data-set="uk" aria-pressed="false">UA</button><button data-set="en" aria-pressed="false">EN</button><button data-set="da" aria-pressed="true">DA</button></div>
    <a class="btn sm main" href="https://app.nightlex.com/" data-app="" data-t="open">Åbn</a>
@@ -70,7 +70,7 @@
     <div class="dots" id="dots"></div>
     <div class="chip c1"><b>halv tre</b><span data-t="ch1">= 2:30</span></div>
     <div class="chip c2"><i class="spk"></i><span data-t="ch2">Et vindue lyser op</span></div>
-    <div class="chip c3"><b>+15 XP</b><span data-t="ch3">pr. lektion</span></div>
+    <div class="chip c3"><b>+12 XP</b><span data-t="ch3">pr. svar</span></div>
    </div>
   </div>
   <div class="street" id="heroStreet" aria-hidden="true"></div>
@@ -84,13 +84,13 @@
    <article class="fc fc-l">
     <div class="fi lantern"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v2M14 3v2"></path><path d="M8 7h8l1 10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" class="fill"></path><path d="M12 10.5c1.4 1.4 1.4 3 0 4.5-1.4-1.5-1.4-3.1 0-4.5z" class="flame"></path></svg></div>
     <h3 data-t="f1">Lygten</h3>
-    <p data-t="f1p">Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med store bogstaver på telefonen — eller lad spillet sige den for dig.</p>
+    <p data-t="f1p">Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med stor skrift på telefonen — eller lad spillet sige den for dig.</p>
     <button class="demo-say" id="sayDemo" type="button"><span class="w" lang="da">Har I noget mod hovedpine?</span><small data-t="f1s">У вас є щось від головного болю? (ukrainsk)</small><i class="sp"></i></button>
    </article>
    <article class="fc fc-k">
     <div class="fi till"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></div>
     <h3 data-t="f2">Natkassen</h3>
-    <p data-t="f2p">Priser, klokkeslæt og numre, når du hører dem. Danske tal er svære — her bliver de lette.</p>
+    <p data-t="f2p">Forstå priser, klokkeslæt og numre, når de bliver sagt. Danske tal er svære — her bliver de lette.</p>
     <div class="flip" id="flip"><span class="fw" lang="da">halvfems</span><span class="eq">=</span><span class="fn">90</span></div>
    </article>
    <article class="fc fc-t">
@@ -105,13 +105,13 @@
  <section class="sec streetsec" id="street">
   <div class="wrap">
    <span class="eyebrow" data-t="e_st">Din gade</span>
-   <h2 data-t="h_st">Hver dag med læring tænder lys i et vindue</h2>
-   <p class="sub" data-t="sub_st">Med XP får natgaden en kat, blomster, lyskæder, lanterner… Træk i skyderen og se den vågne op.</p>
+   <h2 data-t="h_st">Hver dag, du lærer, tænder lys i et vindue</h2>
+   <p class="sub" data-t="sub_st">Med XP får natgaden en kat, blomster, lyskæder, lanterner… Træk i skyderen og se den komme til live.</p>
   </div>
   <div class="st-box">
    <div class="street big" id="playStreet" aria-hidden="true"></div>
    <div class="wrap st-ctl">
-    <label class="xp"><span><b id="xpN">0</b> XP</span><input type="range" id="xp" min="0" max="2000" step="10" value="0" aria-label="XP"></label>
+    <label class="xp"><span><b id="xpN">0</b> XP</span><input type="range" id="xp" min="0" max="12" step="1" value="0" aria-label="XP"></label>
     <p class="st-new" id="stNew" aria-live="polite" data-t="st0">Træk i skyderen →</p>
    </div>
   </div>
@@ -152,7 +152,7 @@
    <span><b data-t="dn">Er du dansker? Hjælp os med at tjekke sætningerne</b><small data-t="dnp">5 minutter · uden login · dine svar gemmes på vores server</small></span>
    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
   </a>
-  <div class="trust only-da"><div class="tc only-da"><b data-t="t4">Hvem står bag — og hvad sker der med mine svar?</b><span data-t="t4p">NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på vores server i EU (api.nightlex.com) uden navn, hvis du ikke selv skriver det, og bruges kun til at rette sætningerne.</span></div></div>
+  <div class="trust only-da"><div class="tc only-da"><b data-t="t4">Hvem står bag — og hvad sker der med mine svar?</b><span data-t="t4p">NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på vores server i EU (api.nightlex.com) uden dit navn, medmindre du selv skriver det, og bruges kun til at rette sætningerne.</span></div></div>
  </section>
 
  <section class="wrap sec" id="faq">
@@ -181,7 +181,7 @@
 <footer class="foot">
  <div class="wrap foot-in">
   <span class="logo sm"><span>Night</span><span class="lx">Lex</span></span>
-  <nav><a href="/da/privacy.html" data-t="ft1">Privatliv</a><a href="/da/credits.html" data-t="ft2">Kilder og licenser</a><a href="https://app.nightlex.com/check.html" data-t="ft3">Tjek af modersmålstalere</a><a href="https://www.instagram.com/nightlex.ua/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@nightlex.ua" rel="noopener">TikTok</a></nav>
+  <nav><a href="/da/privacy.html" data-t="ft1">Privatliv</a><a href="/da/credits.html" data-t="ft2">Kilder og licenser</a><a href="https://app.nightlex.com/check.html" data-t="ft3">Sprogtjek for dansktalende</a><a href="https://www.instagram.com/nightlex.ua/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@nightlex.ua" rel="noopener">TikTok</a></nav>
   <small>© 2026 NightLex</small>
  </div>
 </footer>
