@@ -171,13 +171,24 @@ var xr=$('#xp');if(xr){xr.addEventListener('input',function(){xpDraw(+xr.value)}
  var stp=$('#stNew'),auto=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting||reduce||+xr.value)return;auto.disconnect();if(stp)stp.setAttribute('aria-live','off');var v=0,T=setInterval(function(){v+=1;if(v>3||+xr.dataset.touched){clearInterval(T);if(stp)stp.setAttribute('aria-live','polite');return}xr.value=v;xpDraw(v)},700)})},{threshold:.5});
  auto.observe(xr);xr.addEventListener('pointerdown',function(){xr.dataset.touched='1'})}
 
-/* вбудований браузер Instagram / TikTok / Facebook: там немає «На екран „Додому“» і прогрес може загубитися → підказка відкрити в Safari / Chrome */
+/* вбудований браузер Instagram / TikTok / Facebook: там немає «На екран „Додому“» і прогрес може загубитися → помітна підказка відкрити в Safari / Chrome.
+   4.12.2026 (автор, перевірка на iPhone в Instagram: «плашку зробити більш видною»): яскрава смуга з кроками 1–2, стрілка-пульс до ⋯ угорі праворуч,
+   «Скопіювати посилання»; коли гортаєш — плаваюча кнопка внизу «Відкрий у Safari ↗» (повертає до підказки). */
 (function(){var ua=navigator.userAgent||'';if(!/Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly|Bytedance|BytedanceWebview|Line\//i.test(ua))return;
- var ios=/iPhone|iPad|iPod/i.test(ua),T={uk:[ios?'Відкрий у Safari':'Відкрий у Chrome','Тут не можна поставити гру на екран. Натисни ⋯ вгорі праворуч → «Відкрити в браузері».'],
-  en:[ios?'Open in Safari':'Open in Chrome','You can’t add the game to your home screen here. Tap ⋯ at the top right → “Open in browser”.'],
-  da:[ios?'Åbn i Safari':'Åbn i Chrome','Her kan du ikke lægge spillet på hjemmeskærmen. Tryk på ⋯ øverst til højre → »Åbn i browser«.']},t=T[LANG]||T.uk;
- var d=document.createElement('div');d.className='iab';d.setAttribute('role','note');d.innerHTML='<b></b><span></span><button type="button" aria-label="'+(LANG==='uk'?'Закрити':LANG==='da'?'Luk':'Close')+'">×</button>';
- d.querySelector('b').textContent=t[0];d.querySelector('span').textContent=t[1];d.querySelector('button').onclick=function(){d.style.display='none'};document.body.insertBefore(d,document.body.firstChild)})();
+ var ios=/iPhone|iPad|iPod/i.test(ua),B=ios?'Safari':'Chrome',BU=ios?'Safari':'браузері',BE=ios?'Safari':'your browser',BD=ios?'Safari':'browseren',T={
+  uk:['Відкрий NightLex у '+BU,'Тут, у вбудованому браузері, гру не можна поставити на екран, а прогрес може загубитися.','Натисни <b class="iab-dots">⋯</b> угорі праворуч','Обери <b>«Відкрити в браузері»</b>'+(ios?' або <b>«Відкрити в Safari»</b>':' або <b>«Відкрити в Chrome»</b>'),'Скопіювати посилання','Скопійовано — встав у '+(ios?'Safari':'браузер'),'Відкрий у '+BU,'Закрити'],
+  en:['Open NightLex in '+BE,'In this in-app browser the game can’t be added to your Home Screen, and progress may get lost.','Tap <b class="iab-dots">⋯</b> at the top right','Choose <b>“Open in browser”</b>'+(ios?' or <b>“Open in Safari”</b>':' or <b>“Open in Chrome”</b>'),'Copy link','Copied — paste it in '+BE,'Open in '+BE,'Close'],
+  da:['Åbn NightLex i '+BD,'I denne indbyggede browser kan spillet ikke lægges på hjemmeskærmen, og dine svar kan gå tabt.','Tryk på <b class="iab-dots">⋯</b> øverst til højre','Vælg <b>»Åbn i browser«</b>'+(ios?' eller <b>»Åbn i Safari«</b>':' eller <b>»Åbn i Chrome«</b>'),'Kopiér link','Kopieret — indsæt det i '+BD,'Åbn i '+BD,'Luk']},t=T[LANG]||T.uk;
+ var d=document.createElement('div');d.className='iab';d.setAttribute('role','note');
+ d.innerHTML='<span class="iab-ptr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span><b class="iab-t"></b><p class="iab-p"></p><ol class="iab-s"><li><i>1</i><span></span></li><li><i>2</i><span></span></li></ol><div class="iab-r"><button type="button" class="iab-copy"></button><button type="button" class="iab-x">×</button></div>';
+ d.querySelector('.iab-t').textContent=t[0];d.querySelector('.iab-p').textContent=t[1];var li=d.querySelectorAll('.iab-s span');li[0].innerHTML=t[2];li[1].innerHTML=t[3];
+ var cp=d.querySelector('.iab-copy');cp.textContent=t[4];var x=d.querySelector('.iab-x');x.setAttribute('aria-label',t[7]);
+ cp.onclick=function(){var u=location.origin+location.pathname+location.search;var ok=false;try{navigator.clipboard.writeText(u);ok=true}catch(e){}
+  if(!ok){try{var a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();ok=document.execCommand('copy');a.remove()}catch(e){}}cp.textContent=ok?t[5]:u;cp.classList.add('ok')};
+ var pill=document.createElement('button');pill.type='button';pill.className='iab-pill';pill.innerHTML='<span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';pill.querySelector('span').textContent=t[6];
+ pill.onclick=function(){d.style.display='';scrollTo({top:0,behavior:'smooth'});d.classList.remove('pulse');void d.offsetWidth;d.classList.add('pulse')};
+ x.onclick=function(){d.style.display='none'};document.body.insertBefore(d,document.body.firstChild);document.body.appendChild(pill);
+ var tk=false;addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;var r=d.getBoundingClientRect();pill.classList.toggle('on',d.style.display==='none'||r.bottom<0)})},{passive:true})})();
 
 /* ---------- «Скажи» ---------- */
 (function(){var b=$('#sayDemo');if(!b)return;b.addEventListener('click',function(){try{var ss=window.speechSynthesis;if(!ss)return;ss.cancel();
