@@ -8,17 +8,17 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').mat
 function $(s,c){return (c||doc).querySelector(s)}function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s))}
 
 /* ---------- мова ---------- */
-var EN={tcta_s:'Start without sign-up · 15 minutes a day',tcta:'Start learning',e_tour:'How it looks',h_tour:'Seven screens. That’s the whole game.',sub_tour:'Scroll — each screen lights up another window.',g1e:'Every evening',g1h:'Your evening — 3 steps',g1p:'Review → new words → practice. One pink button leads the way: 15 minutes, and a window on your street lights up.',g1c:'Step 1 of 3 · ~6 min',g2e:'Words',g2h:'Every word comes with a picture and a voice',g2p:'A drawing, an example and real pronunciation. Each word comes back right when you start to forget it.',g2c:'= to greet',g3e:'Conversation',g3h:'Dialogues like real life',g3p:'Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.',g4e:'Lantern',g4h:'Show your phone at the pharmacy',g4p:'Phrases for the pharmacy, doctor, school and 112. In big letters — or the game says it for you. Keep your own in “My phrases”.',g4c:'Show in big letters',g5e:'Late-night shop',g5h:'Prices and times by ear',g5p:'“halvfems” is 90, “halv tre” is 2:30. Danish numbers are tricky — here they finally click.',g6e:'Your week',g6h:'See what you can already say',g6p:'Not just numbers: this week’s phrases, with sound. Missed a day? That’s fine.',g7e:'Achievements',g7h:'Rewards for what you’ve done — no pressure',g7p:'Medals for words, days of learning and conversations. Any order, no streaks, no guilt.',g7c:'8 of 18 unlocked',n1:'How it looks',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Start',kick:'For newcomers in Denmark',
+var EN={g3n:'Café in Copenhagen',g3l:'A1 dialogue',g3b1:'Hi! What can I get you?',g3b2:'A coffee, please.',g3b3:'Small or large?',g3b4:'“tak” at the end = a polite “please”',tcta_s:'Start without sign-up · 20 minutes a day',tcta:'Start learning',e_tour:'How it looks',h_tour:'Seven screens. That’s the whole game.',sub_tour:'Scroll — each screen lights up another window.',g1e:'Every evening',g1h:'Your evening — 3 steps',g1p:'Review → new words → practice. One pink button leads the way: 20 minutes, and a window on your street lights up.',g1c:'Step 1 of 3 · ~6 min',g2e:'Words',g2h:'Every word comes with a picture and a voice',g2p:'A drawing, an example and real pronunciation. Each word comes back right when you start to forget it.',g2c:'= to greet',g3e:'Conversation',g3h:'Dialogues like real life',g3p:'Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.',g4e:'Lantern',g4h:'Show your phone at the pharmacy',g4p:'Phrases for the pharmacy, doctor, school and 112. In big letters — or the game says it for you. Keep your own in “My phrases”.',g4c:'Show in big letters',g5e:'Late-night shop',g5h:'Prices and times by ear',g5p:'“halvfems” is 90, “halv tre” is 2:30. Danish numbers are tricky — here they finally click.',g6e:'Your week',g6h:'See what you can already say',g6p:'Not just numbers: this week’s phrases, with sound. Missed a day? That’s fine.',g7e:'Achievements',g7h:'Rewards for what you’ve done — no pressure',g7p:'Medals for words, days of learning and conversations. Any order, no streaks, no guilt.',g7c:'8 of 18 unlocked',n1:'How it looks',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Start',kick:'For newcomers in Denmark',
 h1:'Learn Danish<br><span class="grad">for real life in Denmark.</span>',
-lead:'The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 15 minutes a day — and your night-time street gets a little brighter each evening.',
-start:'Start learning',sec:'How to add it to your phone',pl1:'Start without sign-up',pl2:'15 min a day',pl3:'iPhone & Android',pl4:'Beginner to B2',
+lead:'The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 20 minutes a day — and your night-time street gets a little brighter each evening.',
+start:'Start learning',sec:'How to add it to your phone',pl1:'Start without sign-up',pl2:'20 min a day',pl3:'iPhone & Android',pl4:'Beginner to B2',
 ch1:'= 2:30',ch2:'A window lit up',ch3:'per answer',
 e_life:'For real life',h_life:'What you need tomorrow',sub_life:'Not “the cat is on the table” — the phrases and numbers you meet every day in Denmark.',
 f1:'Lantern',f1p:'Phrases for the pharmacy, the doctor, school and 112. Show the phrase in big letters — or let the game say it for you.',f1s:'Do you have anything for a headache?',
 f2:'Night checkout',f2p:'Prices, times and numbers by ear. Danish numbers are tricky — here they become simple.',
 f3:'Talk',f3p:'Dialogues in a café, at the doctor, at work. Say it aloud — and the street windows light up with every correct word.',
 e_st:'Your street',h_st:'Every day of learning lights a window',sub_st:'Earn XP and your street at night gets a cat, flowers, string lights, lanterns… Drag the slider and watch it come alive.',st0:'Drag the slider →',
-e_how:'How it works',h_how:'15 minutes. Three steps. Every day.',
+e_how:'How it works',h_how:'20 minutes. Three steps. Every day.',
 s1:'Review',s1p:'Words come back right when you start to forget them.',s2:'New words',s2p:'A picture, a natural voice and a sentence from life — not just a translation.',
 s3:'Practice',s3p:'Build a sentence, find the mistake, say it aloud — and that’s today done.',
 calm:'No pressure: missed a day? No problem. You can also take a break for 3, 7 or 14 days.',
@@ -27,30 +27,30 @@ i1:'Open app.nightlex.com in Safari',i2:'Tap “Share” at the bottom',i3:'Choo
 a1:'Open app.nightlex.com in Chrome',a2:'Tap ⋮ at the top right',a3:'Choose “Add to Home screen”',
 inst_note:'Tip: on iPhone your progress is safer when the game is on the home screen.',
 e_tr:'Honestly',h_tr:'We make this for people, not for ads',
-t1:'Free',t2:'Your data is yours',t2p:'Your progress stays on your phone. We do not track you.',
+t1:'Open',t2:'Your data is yours',t2p:'Your progress stays on your phone.',
 t3:'Honest about the texts',t3p:'Words and sentences were written by AI. Danish speakers have started checking them — we fix every mistake they find.',t4:'Who is behind this?',t4p:'NightLex is a small independent project for Ukrainians in Denmark. The texts and exercises were written by AI; native speakers are checking them step by step, and we fix every mistake they find.',
 dn:'Know a Dane? Ask them to check our sentences',dnp:'5 minutes · send them the link nightlex.com/da',
 e_faq:'Questions',h_faq:'Common questions',
 q1:'Do I need to sign up?',a1x:'Not to start. Open the game and start learning right away — no email, no password.',
 q2:'How do I put the game on my phone?',a2x:'Open app.nightlex.com and add it to your home screen: on iPhone — “Share” → “Add to Home Screen”, on Android — ⋮ → “Add to Home screen”. It takes 20 seconds.',
 q3:'I’m a complete beginner. Is it for me?',a3x:'Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start.',
-q4:'Where is my progress stored?',a4x:'On your phone. We do not ask for your email and do not track you. Add the game to your home screen — progress is safer there.',
+q4:'Where is my progress stored?',a4x:'On your phone. We don’t ask for your email; usage statistics without your name, only if you agree. Add the game to your home screen — progress is safer there.',
 q5:'Who checks the texts?',a5x:'Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game.',
 q7:'How much does it cost?',a7x:'Right now every part of the game is open. If paid features ever appear, we’ll announce them here in advance.',
-q6:'How much time a day?',a6x:'You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a break.',
+q6:'How much time a day?',a6x:'You choose the pace: up to 20, 30 or 60 minutes a day. Missed a day? No problem — you can even take a break.',
 h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'Start without sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licenses',ft3:'Native speaker check'};
-var DA={g5c:'= 2.30',tcta_s:'Start uden login · 15 minutter om dagen',tcta:'Tjek sætninger',e_tour:'Sådan ser det ud',h_tour:'Sådan ser spillet ud',sub_tour:'Rul ned – hver skærm tænder lys i endnu et vindue.',g1e:'Hver aften',g1h:'Din aften — 3 trin',g1p:'Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 15 minutter, og der tændes lys i et vindue på din gade.',g1c:'Trin 1 af 3 · ca. 6 min',g2e:'Ord',g2h:'Hvert ord med billede og lyd',g2p:'En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.',g2c:'= at hilse (вітатися)',g3e:'Samtale',g3h:'Dialoger som i virkeligheden',g3p:'Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.',g4e:'Lommelygten',g4h:'Vis telefonen på apoteket',g4p:'Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.',g4c:'Vis med stor skrift',g5e:'Natkiosken',g5h:'Forstå priser og klokkeslæt, når de bliver sagt',g5p:'»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.',g6e:'Din uge',g6h:'Se, hvad du allerede kan sige',g6p:'Ikke kun tal: ugens nye sætninger – med lyd. Har man sprunget en dag over? Det er helt i orden.',g7e:'Medaljer',g7h:'Belønning for det, man har nået – uden pres',g7p:'Medaljer for ord, dage med læring og samtaler. I din egen rækkefølge – uden streaks og uden dårlig samvittighed.',g7c:'8 af 18 åbnet',n1:'Sådan ser det ud',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Tjek',kick:'Uden login · 5 minutter',
+var DA={g3n:'Café i København',g3l:'dialog A1',g5c:'= 2.30',tcta_s:'Start uden login · 20 minutter om dagen',tcta:'Tjek sætninger',e_tour:'Sådan ser det ud',h_tour:'Sådan ser spillet ud',sub_tour:'Rul ned – hver skærm tænder lys i endnu et vindue.',g1e:'Hver aften',g1h:'Din aften — 3 trin',g1p:'Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 20 minutter, og der tændes lys i et vindue på din gade.',g1c:'Trin 1 af 3 · ca. 6 min',g2e:'Ord',g2h:'Hvert ord med billede og lyd',g2p:'En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.',g2c:'= at hilse (вітатися)',g3e:'Samtale',g3h:'Dialoger som i virkeligheden',g3p:'Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.',g4e:'Lommelygten',g4h:'Vis telefonen på apoteket',g4p:'Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.',g4c:'Vis med stor skrift',g5e:'Natkiosken',g5h:'Forstå priser og klokkeslæt, når de bliver sagt',g5p:'»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.',g6e:'Din uge',g6h:'Se, hvad du allerede kan sige',g6p:'Ikke kun tal: ugens nye sætninger – med lyd. Har man sprunget en dag over? Det er helt i orden.',g7e:'Medaljer',g7h:'Belønning for det, man har nået – uden pres',g7p:'Medaljer for ord, dage med læring og samtaler. I din egen rækkefølge – uden streaks og uden dårlig samvittighed.',g7c:'8 af 18 åbnet',n1:'Sådan ser det ud',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Tjek',kick:'Uden login · 5 minutter',
 h1:'Hjælp ukrainere<br><span class="grad">med at lære dansk.</span>',
 lead:'NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
-start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Start uden login',pl2:'15 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
+start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Start uden login',pl2:'20 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
 ch1:'= 2:30',ch2:'Et vindue lyser op',ch3:'pr. svar',
 e_life:'Til hverdagen',h_life:'Det, man har brug for i morgen',sub_life:'Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.',
 f1:'Lommelygten',f1p:'Sætninger til apoteket, lægen, skolen og 112. Vis sætningen med stor skrift på telefonen — eller lad spillet sige den for dig.',f1s:'У вас є щось від головного болю? (ukrainsk)',
 f2:'Natkiosken',f2p:'Forstå priser, klokkeslæt og numre, når de bliver sagt. Danske tal er svære — her bliver de til at forstå.',
 f3:'Samtale',f3p:'Dialoger på en café, hos lægen, på arbejdet. Sig det højt — og gadens vinduer lyser op for hvert rigtigt ord.',
 e_st:'Din gade',h_st:'Hver dag, du lærer, tænder lys i et vindue',sub_st:'Med XP får natgaden en kat, blomster, lyskæder, lanterner… Træk i skyderen og se den vågne.',st0:'Træk i skyderen →',
-e_how:'Sådan virker det',h_how:'15 minutter. Tre trin. Hver dag.',
+e_how:'Sådan virker det',h_how:'20 minutter. Tre trin. Hver dag.',
 s1:'Repetition',s1p:'Ordene kommer igen, lige når man er ved at glemme dem.',s2:'Nye ord',s2p:'Et billede, en naturlig stemme og en sætning fra hverdagen — ikke kun en oversættelse.',
 s3:'Øvelse',s3p:'Byg en sætning, find fejlen, sig det højt — så er dagen klaret.',
 calm:'Uden pres: springer man en dag over, er det helt fint. Man kan også holde pause i 3, 7 eller 14 dage.',
@@ -59,7 +59,7 @@ i1:'Åbn app.nightlex.com i Safari',i2:'Tryk på “Del” nederst',i3:'Vælg �
 a1:'Åbn app.nightlex.com i Chrome',a2:'Tryk på ⋮ øverst til højre',a3:'Vælg “Føj til startskærm”',
 inst_note:'Tip: på iPhone gemmes dine fremskridt bedst, når spillet ligger på hjemmeskærmen.',
 e_tr:'Ærligt',h_tr:'Vi laver det for mennesker, ikke for reklamer',
-t1:'Gratis',t2:'Dine data er dine',t2p:'Elevernes fremskridt bliver på deres telefon. Vi sporer ingen.',
+t1:'Åben',t2:'Dine data er dine',t2p:'Elevernes fremskridt bliver på deres telefon.',
 t3:'Ærligt om teksterne',t3p:'Ord og sætninger er skrevet af AI. Danskere er begyndt at tjekke dem — og vi retter hver fejl, de finder. Måske også dig?',t4:'Hvem står bag — og hvad sker der med mine svar?',t4p:'NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på en server i EU uden dit navn, medmindre du selv skriver det, og bruges kun til at rette sætningerne.',
 dn:'Er du dansker? Hjælp os med at tjekke sætningerne',dnp:'5 minutter · uden login · dine svar gemmes på vores server',
 e_faq:'Spørgsmål',h_faq:'Ofte stillede spørgsmål',
@@ -69,7 +69,7 @@ q3:'Hvordan kan jeg hjælpe som dansker?',a3x:'Åbn tjeksiden, læs korte sætni
 q4:'Hvad sker der med mine svar?',a4x:'De gemmes på vores server i EU og bruges kun til at rette sætningerne. Vi beder ikke om e-mail.',
 q5:'Hvem tjekker teksterne?',a5x:'Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder.',
 q7:'Hvad koster det?',a7x:'Lige nu er alle dele af spillet åbne. Hvis der kommer betalte funktioner, skriver vi det her i god tid.',
-q6:'Hvor meget tid tager det om dagen?',a6x:'Man vælger selv: 5, 15 eller 30 minutter. Springer man en dag over, er det helt fint.',
+q6:'Hvor meget tid tager det om dagen?',a6x:'Man vælger selv tempoet: op til 20, 30 eller 60 minutter om dagen. Springer man en dag over, er det helt fint.',
 h_final:'Giv en ukrainsk nabo en hånd<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Start uden login · iPhone og Android',
 ft1:'Privatliv',ft2:'Kilder og licenser',ft3:'Sprogtjek for dansktalende'};
 var UK={};$$('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(!(k in UK))UK[k]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
@@ -83,7 +83,9 @@ function setLang(l){LANG=l;var d=l==='en'?EN:l==='da'?DA:UK;root.lang=l;root.set
  $$('[data-app]').forEach(function(a){a.href=withFrom(APP)});
  var m=$('#ctaMain'),s=$('#ctaSec'),f=$('.final [data-app]');
  if(l==='da'){if(m)m.href=CHECK;if(f)f.href=CHECK;var tc=$('#ctaTour');if(tc)tc.href=CHECK;if(s)s.href=withFrom(APP)}else if(s)s.href='#install';
- var pre=l==='en'?'en':'ua';$$('#scr img,.ch-phone img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.jpg'});
+ if(l==='da')$$('a.btn.sm.main[data-app]').forEach(function(a){a.href=CHECK});   /* (QA) на /da/ кнопка «Tjek» угорі — на перевірку речень, як головна */
+ if(window.nxApplySrc)nxApplySrc();
+ var pre=l==='en'?'en':'ua';$$('#scr img,.ch-phone img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.webp'});
  stName=null;xpDraw(+($('#xp')||{}).value||0)}
 $$('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-set');var p=l==='uk'?'/':'/'+l+'/';
  if(location.pathname!==p){location.href=p+(location.search||'');return}setLang(l)})});
@@ -187,7 +189,7 @@ var xr=$('#xp');if(xr){xr.addEventListener('input',function(){xpDraw(+xr.value)}
   if(!ok){try{var a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();ok=document.execCommand('copy');a.remove()}catch(e){}}cp.textContent=ok?t[5]:u;cp.classList.add('ok')};
  var pill=document.createElement('button');pill.type='button';pill.className='iab-pill';pill.innerHTML='<span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';pill.querySelector('span').textContent=t[6];
  pill.onclick=function(){d.style.display='';scrollTo({top:0,behavior:'smooth'});d.classList.remove('pulse');void d.offsetWidth;d.classList.add('pulse')};
- x.onclick=function(){d.style.display='none'};document.body.insertBefore(d,document.body.firstChild);document.body.appendChild(pill);
+ x.onclick=function(){d.style.display='none'};document.body.insertBefore(d,document.body.firstChild);document.body.appendChild(pill);document.body.classList.add('iab-on');  /* 5.12.2026: місце під плаваючою кнопкою, щоб вона не закривала низ сторінки */
  var tk=false;addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;var r=d.getBoundingClientRect();pill.classList.toggle('on',d.style.display==='none'||r.bottom<0)})},{passive:true})})();
 
 /* ---------- «Скажи» ---------- */
@@ -213,8 +215,8 @@ setLang(LANG);
 })();
 
 /* 4.12.2026: мітка джерела з відео (?src=tt / ig / … або utm_source) іде далі в гру — щоб в адмінці «Повернення» було видно, яке відео приводить людей, що повертаються. Без імен і без cookie. */
-(function(){try{var q=new URLSearchParams(location.search),s=(q.get('src')||q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,20);if(!s)return;
-  document.querySelectorAll('a[href^="https://app.nightlex.com/"]').forEach(function(a){if(/check\.html/.test(a.href))return;var u=new URL(a.href);u.searchParams.set('src',s);a.href=u.toString()})}catch(e){}})();
+window.nxApplySrc=function(){try{var q=new URLSearchParams(location.search),s=(q.get('src')||q.get('utm_source')||q.get('from')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,20);if(!s)return;
+  document.querySelectorAll('a[href^="https://app.nightlex.com/"]').forEach(function(a){if(/check\.html/.test(a.href))return;var u=new URL(a.href);u.searchParams.set('src',s);a.href=u.toString()})}catch(e){}};nxApplySrc();   /* 5.12.2026 (QA): викликається й після зміни мови — мітка не губиться */
 
 /* 4.12.2026 (автор: «більше екранів з телефоном, щоб кожен щось розповідав» + «анімацію, щоб було вау»): 7 глав.
    Глава заходить у кадр → номер-віконце засвічується, телефон виринає з 3D-нахилу, сяйво розгорається, відблиск пробігає екраном, бульбашка вискакує.

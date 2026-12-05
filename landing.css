@@ -388,3 +388,27 @@ body{background:var(--bg)}
 .dane svg,.dane svg path{stroke:#3A1A4E!important;color:#3A1A4E!important}
 /* 4.12.2026 (автор): у підвалі активні лише обовʼязкові «Приватність» і «Джерела й ліцензії»; решта — неактивні, поки не готові */
 .foot .foot-off{color:var(--dim);opacity:.55;cursor:default;pointer-events:none}
+/* 5.12.2026 (знімок автора): плаваюча «Відкрий у Safari» не закриває підвал */
+.iab-on .foot{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+/* 5.12.2026 (автор: «треба вау-ефект», варіант 1): у главі «Ліхтарик» ліхтар на знімку «дихає» теплим світлом, а за телефоном — тепле сяйво */
+.ch-ph.lt .lt-glow{position:absolute;left:19%;top:22.6%;width:36%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,226,160,.62),rgba(255,176,96,.22) 42%,transparent 70%);mix-blend-mode:screen;pointer-events:none;animation:ltGlow 2.8s ease-in-out infinite}
+.ch-ph.lt .ch-halo{background:radial-gradient(circle at 50% 42%,rgba(255,196,120,.5),rgba(255,150,90,.16) 45%,transparent 70%)!important;animation:ltHalo 3.6s ease-in-out infinite}
+@keyframes ltGlow{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(.9)}45%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}60%{opacity:.8}}
+@keyframes ltHalo{0%,100%{filter:blur(10px) brightness(.9)}50%{filter:blur(10px) brightness(1.3)}}
+@media (prefers-reduced-motion:reduce){.ch-ph.lt .lt-glow,.ch-ph.lt .ch-halo{animation:none}.ch-ph.lt .lt-glow{opacity:.8}}
+/* 5.12.2026 (автор: «якось гарніше зробити»): глава «Розмова» — справжній чат кав'ярні: заголовок, переклад під фразою, підказка NightLex */
+.ch-tx .chat{gap:9px;padding:14px 12px 14px;border-radius:22px;background:linear-gradient(170deg,rgba(255,255,255,.06),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 20px 40px -26px rgba(255,122,168,.45)}
+.chat-hd{display:flex;align-items:center;gap:10px;padding:0 2px 8px;margin-bottom:2px;border-bottom:1px solid rgba(255,255,255,.07)}
+.chat-hd b{display:block;font-size:14.5px;color:#fff}.chat-hd small{display:block;font-size:12px;color:var(--mut)}
+.chat-ic{width:36px;height:36px;flex:none;border-radius:12px;display:grid;place-items:center;color:#FFD27A;background:radial-gradient(circle at 40% 35%,rgba(255,210,122,.35),rgba(255,210,122,.08));box-shadow:0 0 18px -4px rgba(255,210,122,.6)}
+.chat-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chat .b{font-size:15.5px;line-height:1.3;padding:10px 14px 9px}
+.chat .b small{display:block;margin-top:3px;font-size:12.5px;font-weight:500;color:var(--mut)}
+.chat .them{background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.chat .me{color:#2A0F1C;background:linear-gradient(160deg,#FFB3CD,#FF8FB7);box-shadow:0 10px 24px -12px rgba(255,122,168,.8)}
+.chat .me small{color:rgba(42,15,28,.68)}
+.chat .tip{justify-self:center;max-width:100%;display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;color:#FFE7B0;background:rgba(255,210,122,.1);box-shadow:inset 0 0 0 1px rgba(255,210,122,.32)}
+.chat .tip i{font-style:normal;color:#FFD27A;text-shadow:0 0 10px rgba(255,210,122,.9)}
+/* 5.12.2026 (QA + знімок автора): виріз камери в макеті телефона більше не закриває заголовок екрана гри — знімок трохи нижче, низ ховається за рамкою */
+.scr img{top:18px;bottom:auto;height:100%}
+.ch-phone .scr{padding-top:18px}

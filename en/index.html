@@ -2,7 +2,7 @@
 <html lang="en" data-lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
 <title>NightLex — learn Danish, a little every day</title>
 <meta name="description" content="A language game for learning Danish for everyday life in Denmark, with English explanations: phrases, numbers, words and dialogues, at your own pace.">
 <meta name="theme-color" content="#141127">
@@ -25,8 +25,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="NightLex — a game for learning Danish">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (browser)","inLanguage":["en"],"description":"A game for learning Danish (with English explanations) and US English (for Ukrainians), A1 to C2: new words, sentences, real texts, dialogues and smart review."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to sign up?","acceptedAnswer":{"@type":"Answer","text":"Not to start. Open the game and start learning right away — no email, no password."}},{"@type":"Question","name":"How do I put the game on my phone?","acceptedAnswer":{"@type":"Answer","text":"Open app.nightlex.com and add it to your home screen: on iPhone — “Share” → “Add to Home Screen”, on Android — ⋮ → “Add to Home screen”. It takes 20 seconds."}},{"@type":"Question","name":"I’m a complete beginner. Is it for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start."}},{"@type":"Question","name":"Where is my progress stored?","acceptedAnswer":{"@type":"Answer","text":"On your phone. We do not ask for your email and do not track you. Add the game to your home screen — progress is safer there."}},{"@type":"Question","name":"Who checks the texts?","acceptedAnswer":{"@type":"Answer","text":"Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Right now every part of the game is open. If paid features ever appear, we’ll announce them here in advance."}},{"@type":"Question","name":"How much time a day?","acceptedAnswer":{"@type":"Answer","text":"You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a break."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NightLex","url":"https://app.nightlex.com/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Windows, macOS (browser)","inLanguage":["en"],"description":"A game for learning Danish (with English explanations) and US English (for Ukrainians), A1 to C2: new words, sentences, real texts, dialogues and smart review."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to sign up?","acceptedAnswer":{"@type":"Answer","text":"Not to start. Open the game and start learning right away — no email, no password."}},{"@type":"Question","name":"How do I put the game on my phone?","acceptedAnswer":{"@type":"Answer","text":"Open app.nightlex.com and add it to your home screen: on iPhone — “Share” → “Add to Home Screen”, on Android — ⋮ → “Add to Home screen”. It takes 20 seconds."}},{"@type":"Question","name":"I’m a complete beginner. Is it for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start."}},{"@type":"Question","name":"Where is my progress stored?","acceptedAnswer":{"@type":"Answer","text":"On your phone. We don’t ask for your email; usage statistics without your name, only if you agree. Add the game to your home screen — progress is safer there."}},{"@type":"Question","name":"Who checks the texts?","acceptedAnswer":{"@type":"Answer","text":"Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Right now every part of the game is open. If paid features ever appear, we’ll announce them here in advance."}},{"@type":"Question","name":"How much time a day?","acceptedAnswer":{"@type":"Answer","text":"You choose the pace: up to 20, 30 or 60 minutes a day. Missed a day? No problem — you can even take a break."}}]}]</script>
 <link rel="stylesheet" href="/landing.css">
+<!-- Cloudflare Web Analytics (5.12.2026, docs/analytics-plan.md): відвідини без cookies і без номера пристрою --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;416b3480b5704fedb942b3c203d0e05c&quot;}"></script>
 </head>
 <body>
 <div class="sky" aria-hidden="true"><canvas id="stars"></canvas><div class="aur a1"></div><div class="aur a2"></div><div class="moon"></div></div>
@@ -48,24 +49,24 @@
    <div class="hero-txt">
     <span class="kick"><i></i><span data-t="kick">For newcomers in Denmark</span></span>
     <h1 data-t="h1" data-html="">Learn Danish<br><span class="grad">for real life in Denmark.</span></h1>
-    <p class="lead" data-t="lead">The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 15 minutes a day — and your night-time street gets a little brighter each evening.</p>
+    <p class="lead" data-t="lead">The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 20 minutes a day — and your night-time street gets a little brighter each evening.</p>
     <div class="ctas">
      <a class="btn main big glow" href="https://app.nightlex.com/" data-app="" id="ctaMain"><span data-t="start">Start learning</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
      <a class="cta-link" href="#install" id="ctaSec" data-t="sec">How to add it to your phone</a>
     </div>
     <ul class="pills" aria-label="In short">
-     <li data-t="pl1">Start without sign-up</li><li data-t="pl2">15 min a day</li><li data-t="pl3">iPhone &amp; Android</li><li data-t="pl4">Beginner to B2</li>
+     <li data-t="pl1">Start without sign-up</li><li data-t="pl2">20 min a day</li><li data-t="pl3">iPhone &amp; Android</li><li data-t="pl4">Beginner to B2</li>
     </ul>
    </div>
    <div class="stage" aria-hidden="true">
     <div class="halo"></div>
     <div class="phone"><div class="notch"></div><div class="scr" id="scr">
-     <img src="/img/app/ua_home.jpg" data-shot="home" alt="" class="on" width="390" height="844">
-     <img src="/img/app/ua_light.jpg" data-shot="light" alt="" loading="lazy" width="390" height="844">
-     <img src="/img/app/ua_kasa.jpg" data-shot="kasa" alt="" loading="lazy" width="390" height="844">
-     <img src="/img/app/ua_card.jpg" data-shot="card" alt="" loading="lazy" width="390" height="844">
-     <img src="/img/app/ua_stats.jpg" data-shot="stats" alt="" loading="lazy" width="390" height="844">
-     <img src="/img/app/ua_talk.jpg" data-shot="talk" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_home.webp" data-shot="home" alt="" class="on" width="390" height="844">
+     <img src="/img/app/ua_light.webp" data-shot="light" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_kasa.webp" data-shot="kasa" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_card.webp" data-shot="card" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_stats.webp" data-shot="stats" alt="" loading="lazy" width="390" height="844">
+     <img src="/img/app/ua_talk.webp" data-shot="talk" alt="" loading="lazy" width="390" height="844">
     </div></div>
     <div class="dots" id="dots"></div>
     <div class="chip c1"><b>halv tre</b><span data-t="ch1">= 2:30</span></div>
@@ -80,35 +81,35 @@
   <div class="wrap tour-hd"><span class="eyebrow" data-t="e_tour">How it looks</span><h2 data-t="h_tour">Seven screens. That’s the whole game.</h2><p class="sub" data-t="sub_tour">Scroll — each screen lights up another window.</p></div>
   <div class="wrap tour-list">
  <article class="ch l" data-n="1">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_home.jpg" data-shot="home" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g1c">Step 1 of 3 · ~6 min</span></div>
-  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>01</b><span data-t="g1e">Every evening</span></span><h3 data-t="g1h">Your evening — 3 steps</h3><p data-t="g1p">Review → new words → practice. One pink button leads the way: 15 minutes, and a window on your street lights up.</p></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_home.webp" data-shot="home" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g1c">Step 1 of 3 · ~6 min</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>01</b><span data-t="g1e">Every evening</span></span><h3 data-t="g1h">Your evening — 3 steps</h3><p data-t="g1p">Review → new words → practice. One pink button leads the way: 20 minutes, and a window on your street lights up.</p></div>
  </article>
  <article class="ch r no-da" data-n="2">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_card.jpg" data-shot="card" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">hilse</b> <span data-t="g2c">= to greet</span></span></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_card.webp" data-shot="card" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">hilse</b> <span data-t="g2c">= to greet</span></span></div>
   <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>02</b><span data-t="g2e">Words</span></span><h3 data-t="g2h">Every word comes with a picture and a voice</h3><p data-t="g2p">A drawing, an example and real pronunciation. Each word comes back right when you start to forget it.</p></div>
  </article>
  <article class="ch l no-da" data-n="3">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_talk.jpg" data-shot="talk" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">En kaffe, tak.</span></div>
-  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>03</b><span data-t="g3e">Conversation</span></span><h3 data-t="g3h">Dialogues like real life</h3><p data-t="g3p">Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.</p><div class="chat" id="chat"><p class="b them" lang="da">Hej! Hvad skal det være?</p><p class="b me" lang="da">En kaffe, tak.</p><p class="b them" lang="da">Lille eller stor?</p></div></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_talk.webp" data-shot="talk" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">En kaffe, tak.</span></div>
+  <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>03</b><span data-t="g3e">Conversation</span></span><h3 data-t="g3h">Dialogues like real life</h3><p data-t="g3p">Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.</p><div class="chat" id="chat"><div class="chat-hd"><span class="chat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"></path><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"></path><path d="M8.5 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"></path></svg></span><span><b data-t="g3n">Café in Copenhagen</b><small data-t="g3l">A1 dialogue</small></span></div><p class="b them"><span lang="da">Hej! Hvad skal det være?</span><small data-t="g3b1">Hi! What can I get you?</small></p><p class="b me"><span lang="da">En kaffe, tak.</span><small data-t="g3b2">A coffee, please.</small></p><p class="b them"><span lang="da">Lille eller stor?</span><small data-t="g3b3">Small or large?</small></p><p class="b tip"><i aria-hidden="true">✦</i><span data-t="g3b4">“tak” at the end = a polite “please”</span></p></div></div>
  </article>
  <article class="ch r" data-n="4">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_light.jpg" data-shot="light" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g4c">Show in big letters</span></div>
+  <div class="ch-ph lt"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_light.webp" data-shot="light" alt="" loading="lazy" width="390" height="844"><i class="lt-glow" aria-hidden="true"></i><i class="shine"></i></div></div><span class="ch-chip" data-t="g4c">Show in big letters</span></div>
   <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>04</b><span data-t="g4e">Lantern</span></span><h3 data-t="g4h">Show your phone at the pharmacy</h3><p data-t="g4p">Phrases for the pharmacy, doctor, school and 112. In big letters — or the game says it for you. Keep your own in “My phrases”.</p><button class="demo-say" id="sayDemo" type="button"><span class="w" lang="da">Har I noget mod hovedpine?</span><small data-t="f1s">Do you have anything for a headache?</small><i class="sp"></i></button></div>
  </article>
  <article class="ch l" data-n="5">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_kasa.jpg" data-shot="kasa" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">halv tre</b> <span data-t="g5c">= 2:30</span></span></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_kasa.webp" data-shot="kasa" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip"><b lang="da">halv tre</b> <span data-t="g5c">= 2:30</span></span></div>
   <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>05</b><span data-t="g5e">Late-night shop</span></span><h3 data-t="g5h">Prices and times by ear</h3><p data-t="g5p">“halvfems” is 90, “halv tre” is 2:30. Danish numbers are tricky — here they finally click.</p><div class="flip" id="flip"><span class="fw" lang="da">halvfems</span><span class="eq">=</span><span class="fn">90</span></div></div>
  </article>
  <article class="ch r no-da" data-n="6">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_week.jpg" data-shot="week" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">Hvordan går det?</span></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_week.webp" data-shot="week" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" lang="da">Hvordan går det?</span></div>
   <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>06</b><span data-t="g6e">Your week</span></span><h3 data-t="g6h">See what you can already say</h3><p data-t="g6p">Not just numbers: this week’s phrases, with sound. Missed a day? That’s fine.</p></div>
  </article>
  <article class="ch l no-da" data-n="7">
-  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_ach.jpg" data-shot="ach" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g7c">8 of 18 unlocked</span></div>
+  <div class="ch-ph"><div class="ch-halo"></div><div class="phone ch-phone"><div class="notch"></div><div class="scr"><img src="/img/app/ua_ach.webp" data-shot="ach" alt="" loading="lazy" width="390" height="844"><i class="shine"></i></div></div><span class="ch-chip" data-t="g7c">8 of 18 unlocked</span></div>
   <div class="ch-tx"><span class="ch-k"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>07</b><span data-t="g7e">Achievements</span></span><h3 data-t="g7h">Rewards for what you’ve done — no pressure</h3><p data-t="g7p">Medals for words, days of learning and conversations. Any order, no streaks, no guilt.</p></div>
  </article>
   </div>
-  <div class="wrap tour-cta"><a class="btn main big glow" href="https://app.nightlex.com/" data-app="" id="ctaTour"><span data-t="tcta">Start learning</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><small data-t="tcta_s">Start without sign-up · 15 minutes a day</small></div>
+  <div class="wrap tour-cta"><a class="btn main big glow" href="https://app.nightlex.com/" data-app="" id="ctaTour"><span data-t="tcta">Start learning</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><small data-t="tcta_s">Start without sign-up · 20 minutes a day</small></div>
  </section>
 
 
@@ -146,10 +147,10 @@
    <details><summary data-t="q1">Do I need to sign up?</summary><p data-t="a1x">Not to start. Open the game and start learning right away — no email, no password.</p></details>
    <details><summary data-t="q2">How do I put the game on my phone?</summary><p data-t="a2x">Open app.nightlex.com and add it to your home screen: on iPhone — “Share” → “Add to Home Screen”, on Android — ⋮ → “Add to Home screen”. It takes 20 seconds.</p></details>
    <details><summary data-t="q3">I’m a complete beginner. Is it for me?</summary><p data-t="a3x">Yes. Choose “I’m a beginner” and start from the very first word. If you already know some Danish, a short level test finds where to start.</p></details>
-   <details><summary data-t="q4">Where is my progress stored?</summary><p data-t="a4x">On your phone. We do not ask for your email and do not track you. Add the game to your home screen — progress is safer there.</p></details>
+   <details><summary data-t="q4">Where is my progress stored?</summary><p data-t="a4x">On your phone. We don’t ask for your email; usage statistics without your name, only if you agree. Add the game to your home screen — progress is safer there.</p></details>
    <details><summary data-t="q5">Who checks the texts?</summary><p data-t="a5x">Words, sentences and translations were written and checked by AI. Danish speakers have started reading our sentences, and we fix every mistake they find. Spot a mistake — tap ⚑ in the game.</p></details>
    <details><summary data-t="q7">How much does it cost?</summary><p data-t="a7x">Right now every part of the game is open. If paid features ever appear, we’ll announce them here in advance.</p></details>
-   <details><summary data-t="q6">How much time a day?</summary><p data-t="a6x">You choose: 5, 15 or 30 minutes. Missed a day? No problem — you can even take a break.</p></details>
+   <details><summary data-t="q6">How much time a day?</summary><p data-t="a6x">You choose the pace: up to 20, 30 or 60 minutes a day. Missed a day? No problem — you can even take a break.</p></details>
   </div>
  </section>
 
@@ -165,7 +166,7 @@
 <footer class="foot">
  <div class="wrap foot-in">
   <span class="logo sm"><span>Night</span><span class="lx">Lex</span></span>
-  <nav><a href="/en/privacy.html" data-t="ft1">Privacy</a><a href="/en/credits.html" data-t="ft2">Sources &amp; licenses</a><span class="foot-off" aria-disabled="true" title="Скоро" data-t="ft3">Native speaker check</span><span class="foot-off" aria-disabled="true" title="Скоро">Instagram</span><span class="foot-off" aria-disabled="true" title="Скоро">TikTok</span></nav>
+  <nav><a href="/en/privacy.html" data-t="ft1">Privacy</a><a href="/en/credits.html" data-t="ft2">Sources &amp; licenses</a><span class="foot-off" aria-disabled="true" title="Скоро" data-t="ft3">Native speaker check</span><a href="https://www.instagram.com/nightlex.ua/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@nightlex.ua" target="_blank" rel="noopener">TikTok</a></nav>
   <small>© 2026 NightLex</small>
  </div>
 </footer>
