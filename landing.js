@@ -221,29 +221,45 @@ window.nxApplySrc=function(){try{var q=new URLSearchParams(location.search),s=(q
 /* 4.12.2026 (автор: «більше екранів з телефоном, щоб кожен щось розповідав» + «анімацію, щоб було вау»): 7 глав.
    Глава заходить у кадр → номер-віконце засвічується, телефон виринає з 3D-нахилу, сяйво розгорається, відблиск пробігає екраном, бульбашка вискакує.
    Під час прокрутки телефон трохи «пливе» (паралакс). prefers-reduced-motion — усе одразу, без руху. */
-/* ---------- «Як це виглядає»: телефон стоїть, екрани змінюються (20.12.2026) ---------- */
-(function(){try{var sc=document.getElementById('tourSc');if(!sc)return;var dev=sc.querySelector('.tour-dev'),ph=sc.querySelector('.td-phone');
-  var vis=function(e){return e.offsetParent!==null};var steps=[].slice.call(sc.querySelectorAll('.ch')).filter(vis);if(!steps.length)return;
-  document.documentElement.classList.add('tour-js');
+/* ---------- «Як це виглядає» (20.12.2026): на комп'ютері телефон стоїть, екрани змінюються під час прокрутки;
+   на телефоні (≤ 820 px) глави гортаються вбік — свайп, стрілки або дотик до віконця (автор: «незручно читати», коли текст їде під телефон) ---------- */
+(function(){try{var sc=document.getElementById('tourSc');if(!sc)return;var dev=sc.querySelector('.tour-dev'),ph=sc.querySelector('.td-phone'),root=document.documentElement;
+  var all=[].slice.call(sc.querySelectorAll('.ch')),wins=[].slice.call(sc.querySelectorAll('.td-wins i'));
+  var avail=function(e){return !(e.classList.contains('no-da')&&root.getAttribute('data-lang')==='da')};
+  var steps=all.filter(avail);if(!steps.length)return;
+  root.classList.add('tour-js');
   var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var HALO=[['rgba(255,122,168,.42)','rgba(143,107,255,.22)'],['rgba(255,210,122,.42)','rgba(255,122,168,.2)'],['rgba(143,107,255,.45)','rgba(110,200,255,.18)'],['rgba(255,196,120,.5)','rgba(255,150,90,.16)'],['rgba(120,230,200,.36)','rgba(143,107,255,.22)'],['rgba(255,122,168,.4)','rgba(255,210,122,.2)'],['rgba(168,140,255,.45)','rgba(255,122,168,.2)']];
-  var cur=-1;
+  var ARIA={uk:['Попередній екран','Наступний екран'],en:['Previous screen','Next screen'],da:['Forrige skærm','Næste skærm']};
+  var bP=sc.querySelector('.td-arr.prev'),bN=sc.querySelector('.td-arr.next');
+  var cur=-1,deck=false,tick=false;
+  function arrows(){if(!bP||!bN)return;var a=ARIA[root.getAttribute('data-lang')]||ARIA.uk;bP.setAttribute('aria-label',a[0]);bN.setAttribute('aria-label',a[1]);bP.disabled=cur<=0;bN.disabled=cur>=steps.length-1}
   function show(k){if(k===cur)return;var prev=cur;cur=k;var n=steps[k].getAttribute('data-n');dev.setAttribute('data-i',n);
     var h=HALO[(+n-1)%HALO.length];dev.style.setProperty('--h1',h[0]);dev.style.setProperty('--h2',h[1]);
     [].forEach.call(sc.querySelectorAll('.td-scr img'),function(im){var on=im.getAttribute('data-i')===n;
       if(on){im.classList.remove('was');im.classList.add('on')}else if(im.classList.contains('on')){im.classList.remove('on');im.classList.add('was')}else im.classList.remove('was')});
     [].forEach.call(sc.querySelectorAll('.td-chips .ch-chip'),function(c){c.classList.toggle('on',c.getAttribute('data-i')===n)});
-    var ws=[].slice.call(sc.querySelectorAll('.td-wins i')).filter(vis);ws.forEach(function(w,j){w.classList.toggle('lit',j<=k);w.classList.toggle('cur',j===k)});
+    wins.filter(avail).forEach(function(w,j){w.classList.toggle('lit',j<=k);w.classList.toggle('cur',j===k)});
     steps.forEach(function(s,j){s.classList.toggle('act',j===k);if(j<=k)s.classList.add('in')});
-    if(prev>=0&&!red){ph.classList.remove('flash');void ph.offsetWidth;ph.classList.add('flash')}}
-  var tick=false;function upd(){tick=false;var st2=[].slice.call(sc.querySelectorAll('.ch')).filter(vis);if(!st2.length)return;if(st2.length!==steps.length){steps=st2;cur=-1}var vh=innerHeight,line=vh*(innerWidth<=820?.78:.55),k=0;
-    steps.forEach(function(s,j){if(s.getBoundingClientRect().top<line)k=j});show(k);
-    var mob=innerWidth<=820,dr=dev.getBoundingClientRect();dev.classList.toggle('stuck',mob&&dr.top<=(parseFloat(getComputedStyle(dev).top)||0)+1);
-    if(mob){var db=dr.bottom-14;steps.forEach(function(s){var t=s.querySelector('.ch-tx');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--tv',Math.max(0,Math.min(1,(r.top-db+30)/56)).toFixed(3))})}else steps.forEach(function(s){var t=s.querySelector('.ch-tx');if(t)t.style.removeProperty('--tv')});
+    if(prev>=0&&!red){ph.classList.remove('flash');void ph.offsetWidth;ph.classList.add('flash')}
+    arrows()}
+  function upd(){tick=false;var st2=all.filter(avail);if(st2.length!==steps.length){steps=st2;cur=-1}
+    if(deck){show(Math.max(0,Math.min(steps.length-1,cur)));arrows();return}
+    var line=innerHeight*.55,k=0;steps.forEach(function(s,j){if(s.getBoundingClientRect().top<line)k=j});show(k);
     if(red)return;var r=steps[k].getBoundingClientRect(),p=Math.max(0,Math.min(1,(line-r.top)/Math.max(1,r.height)));
     ph.style.setProperty('--try',((p-.5)*-16-2).toFixed(2)+'deg');ph.style.setProperty('--trx',(5-p*4).toFixed(2)+'deg')}
-  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
-  if(window.MutationObserver)new MutationObserver(function(){requestAnimationFrame(upd)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})}catch(e){}})();
+  function go(k,d){if(k<0||k>=steps.length||k===cur)return;
+    if(!deck){steps[k].scrollIntoView({behavior:red?'auto':'smooth',block:'center'});return}
+    sc.classList.toggle('back',d<0);show(k);
+    if(!red){ph.style.setProperty('--try',(d>0?-18:6)+'deg');clearTimeout(go.t);go.t=setTimeout(function(){ph.style.setProperty('--try','-7deg')},420)}}
+  function mode(){var m=innerWidth<=820;if(m!==deck){deck=m;sc.classList.toggle('deck',m);ph.style.setProperty('--try','-7deg');ph.style.setProperty('--trx','5deg')}upd()}
+  if(bP)bP.addEventListener('click',function(){go(cur-1,-1)});if(bN)bN.addEventListener('click',function(){go(cur+1,1)});
+  wins.forEach(function(w,i){w.addEventListener('click',function(){var k=steps.indexOf(all[i]);if(k>=0)go(k,k>cur?1:-1)})});
+  var x0=null,y0=0;sc.addEventListener('touchstart',function(e){if(!deck||e.touches.length>1)return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  sc.addEventListener('touchend',function(e){if(!deck||x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)go(cur+(dx<0?1:-1),dx<0?1:-1)},{passive:true});
+  addEventListener('scroll',function(){if(!deck&&!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',mode);mode();
+  if(window.MutationObserver)new MutationObserver(function(){requestAnimationFrame(upd)}).observe(root,{attributes:true,attributeFilter:['data-lang']})}catch(e){}})();
 /* ---------- перший екран: телефон злегка повертається за курсором (лише миша) ---------- */
 (function(){var st=document.querySelector('.hero .stage');if(!st||!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var raf=0,tx=0,ty=0;st.addEventListener('pointermove',function(e){var r=st.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5);ty=((e.clientY-r.top)/r.height-.5);if(!raf)raf=requestAnimationFrame(function(){raf=0;st.style.setProperty('--hx',(tx*12).toFixed(2)+'deg');st.style.setProperty('--hy',(ty*-10).toFixed(2)+'deg')})});
