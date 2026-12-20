@@ -312,7 +312,7 @@ window.nxApplySrc=function(){try{var q=new URLSearchParams(location.search),s=(q
     if(gest)say(DA[k],pb)}
   function pick(i){var t=L(),q=t.q[k],ok=i===q[1];gest=true;
     [].forEach.call(Q.querySelectorAll('.try-o'),function(b,j){b.disabled=true;if(j===q[1])b.classList.add('good');else if(j===i)b.classList.add('bad')});
-    if(ok){got++;wins();var w=card.querySelector('.try-w[data-w="'+(got-1)+'"]');if(w&&!red){w.classList.remove('burst');void w.offsetWidth;w.classList.add('burst')}}
+    if(ok){got++;wins();var w=card.querySelector('.try-w[data-w="'+(got-1)+'"]');if(w&&!red){w.classList.remove('burst');void w.getBoundingClientRect();w.classList.add('burst')}}
     var fb=Q.querySelector('.try-fb');fb.hidden=false;fb.innerHTML='<p><b>'+esc(ok?t.ok:t.no)+'</b> '+esc(q[2])+'</p><button type="button" class="btn ghost try-nx">'+esc(t.nx)+' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>';
     fb.querySelector('.try-nx').addEventListener('click',function(){k++;if(k<3)draw();else done()})}
   function done(){var t=L();Q.hidden=true;end.hidden=false;card.classList.toggle('all',got===3);
