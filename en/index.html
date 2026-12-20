@@ -2,7 +2,7 @@
 <html lang="en" data-lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self' https://voice-da0.nightlex.com https://voice-da1.nightlex.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
 <title>NightLex — learn Danish, a little every day</title>
 <meta name="description" content="A language game for learning Danish for everyday life in Denmark, with English explanations: phrases, numbers, words and dialogues, at your own pace.">
 <meta name="theme-color" content="#141127">
@@ -78,6 +78,17 @@
  </section>
 
  <section class="mq" aria-hidden="true" lang="da"><div class="mq-row"><div class="mq-track"><span><i></i>Hvordan går det?</span><span><i></i>En kaffe, tak.</span><span><i></i>Har I noget mod hovedpine?</span><span><i></i>Hvad koster det?</span><span><i></i>Jeg forstår ikke helt.</span><span><i></i>Kan du tale lidt langsommere?</span><span><i></i>Må jeg betale med kort?</span><span><i></i>halv tre = 2:30</span><span><i></i>Hvordan går det?</span><span><i></i>En kaffe, tak.</span><span><i></i>Har I noget mod hovedpine?</span><span><i></i>Hvad koster det?</span><span><i></i>Jeg forstår ikke helt.</span><span><i></i>Kan du tale lidt langsommere?</span><span><i></i>Må jeg betale med kort?</span><span><i></i>halv tre = 2:30</span></div></div><div class="mq-row rev"><div class="mq-track"><span><i></i>Undskyld, hvor er stationen?</span><span><i></i>Jeg har en tid hos lægen.</span><span><i></i>Tak for i dag!</span><span><i></i>Vi ses i morgen.</span><span><i></i>Hvor længe har du boet her?</span><span><i></i>Jeg vil gerne have en kvittering.</span><span><i></i>Det lyder godt.</span><span><i></i>halvfems = 90</span><span><i></i>Undskyld, hvor er stationen?</span><span><i></i>Jeg har en tid hos lægen.</span><span><i></i>Tak for i dag!</span><span><i></i>Vi ses i morgen.</span><span><i></i>Hvor længe har du boet her?</span><span><i></i>Jeg vil gerne have en kvittering.</span><span><i></i>Det lyder godt.</span><span><i></i>halvfems = 90</span></div></div></section>
+
+ <section class="sec try learner" id="try" aria-labelledby="tryH">
+  <div class="wrap try-in">
+   <div class="try-hd"><span class="eyebrow" data-t="tyk">Try it in 1 minute</span><h2 id="tryH" data-t="tyh">Three phrases from a Danish day</h2><p class="sub" data-t="tys">Listen and pick what it means. Every phrase you get right lights a window.</p></div>
+   <div class="try-card" id="tryCard">
+    <div class="try-st" aria-hidden="true"><div class="try-h h0"><span class="try-roof"></span><span class="try-w" data-w="0"><i></i><i></i><i></i><i></i></span><span class="try-d"></span></div><div class="try-h h1"><span class="try-roof"></span><span class="try-w" data-w="1"><i></i><i></i><i></i><i></i></span><span class="try-d"></span></div><div class="try-h h2"><span class="try-roof"></span><span class="try-w" data-w="2"><i></i><i></i><i></i><i></i></span><span class="try-d"></span></div><span class="try-moon"></span></div>
+    <div class="try-q" id="tryQ" aria-live="polite"></div>
+    <div class="try-end" id="tryEnd" hidden=""><p class="try-res" id="tryRes"></p><p class="try-note" id="tryNote"></p><div class="try-ctas"><a class="btn main glow" href="https://app.nightlex.com/" data-app=""><span data-t="tyc">Continue in the game</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><button class="try-again" type="button" id="tryAgain" data-t="tya">Try again</button></div></div>
+   </div>
+  </div>
+ </section>
 
  <section class="sec tour" id="tour">
   <div class="wrap tour-hd"><span class="eyebrow" data-t="e_tour">How it looks</span><h2 data-t="h_tour">Seven screens. That’s the whole game.</h2><p class="sub" data-t="sub_tour">Scroll — each screen lights up another window.</p></div>
@@ -160,7 +171,7 @@
 
  <section class="final">
   <div class="wrap fin-in">
-   <div class="fin-win" id="finWin" aria-hidden="true"><span class="fw-ray"></span><span class="fw-fr"><i></i><i></i><i></i><i></i></span><span class="fw-sill"></span></div>
+   <div class="fin-win" id="finWin" aria-hidden="true"><span class="fw-ray"></span><span class="fw-fr"><i></i><i></i><i></i><i></i></span><span class="fw-sill"></span><i class="ffl"></i><i class="ffl"></i><i class="ffl"></i><i class="ffl"></i><i class="ffl"></i><i class="ffl"></i></div>
    <h2 data-t="h_final" data-html="">Your first window lights up<br><span class="grad">tonight.</span></h2>
    <a class="btn main big glow" href="https://app.nightlex.com/" data-app=""><span data-t="start2">Start learning</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
    <p class="fin-s" data-t="fin_s">Start without sign-up · iPhone &amp; Android</p>

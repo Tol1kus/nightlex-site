@@ -9,7 +9,7 @@ function $(s,c){return (c||doc).querySelector(s)}function $$(s,c){return Array.p
 
 /* ---------- мова ---------- */
 var EN={g3n:'Café in Copenhagen',g3l:'A1 dialogue',g3b1:'Hi! What can I get you?',g3b2:'A coffee, please.',g3b3:'Small or large?',g3b4:'“tak” at the end = a polite “please”',tcta_s:'Start without sign-up · 20 minutes a day',tcta:'Start learning',e_tour:'How it looks',h_tour:'Seven screens. That’s the whole game.',sub_tour:'Scroll — each screen lights up another window.',g1e:'Every evening',g1h:'Your evening — 3 steps',g1p:'Review → new words → practice. One pink button leads the way: 20 minutes, and a window on your street lights up.',g1c:'Step 1 of 3 · ~6 min',g2e:'Words',g2h:'Every word comes with a picture and a voice',g2p:'A drawing, an example and real pronunciation. Each word comes back right when you start to forget it.',g2c:'= to greet',g3e:'Conversation',g3h:'Dialogues like real life',g3p:'Café, doctor, work. Pick an answer or say it out loud — the game helps if something is off.',g4e:'Lantern',g4h:'Show your phone at the pharmacy',g4p:'Phrases for the pharmacy, doctor, school and 112. In big letters — or the game says it for you. Keep your own in “My phrases”.',g4c:'Show in big letters',g5e:'Late-night shop',g5h:'Prices and times by ear',g5p:'“halvfems” is 90, “halv tre” is 2:30. Danish numbers are tricky — here they finally click.',g6e:'Your week',g6h:'See what you can already say',g6p:'Not just numbers: this week’s phrases, with sound. Missed a day? That’s fine.',g7e:'Achievements',g7h:'Rewards for what you’ve done — no pressure',g7p:'Medals for words, days of learning and conversations. Any order, no streaks, no guilt.',g7c:'8 of 18 unlocked',n1:'How it looks',n2:'Street',n3:'On your phone',n4:'FAQ',open:'Start',kick:'For newcomers in Denmark',
-h1:'Learn Danish<br><span class="grad">for real life in Denmark.</span>',
+tyk:'Try it in 1 minute',tyh:'Three phrases from a Danish day',tys:'Listen and pick what it means. Every phrase you get right lights a window.',tyc:'Continue in the game',tya:'Try again',h1:'Learn Danish<br><span class="grad">for real life in Denmark.</span>',
 lead:'The pharmacy, the doctor, school, work — learn exactly what you’ll need tomorrow. 20 minutes a day — and your night-time street gets a little brighter each evening.',
 start:'Start learning',sec:'How to add it to your phone',pl1:'Start without sign-up',pl2:'20 min a day',pl3:'iPhone & Android',pl4:'Beginner to B2',
 ch1:'= 2:30',ch2:'A window lit up',ch3:'per answer',
@@ -41,7 +41,7 @@ q6:'How much time a day?',a6x:'You choose the pace: up to 20, 30 or 60 minutes a
 h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'Start without sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licenses',ft3:'Native speaker check'};
 var DA={g3n:'Café i København',g3l:'dialog A1',g3b4:'«tak» til sidst gør det høfligt',g5c:'= 2.30',tcta_s:'Start uden login · 20 minutter om dagen',tcta:'Tjek sætninger',e_tour:'Sådan ser det ud',h_tour:'Sådan ser spillet ud',sub_tour:'Rul ned – hver skærm tænder lys i endnu et vindue.',g1e:'Hver aften',g1h:'Din aften — 3 trin',g1p:'Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 20 minutter, og der tændes lys i et vindue på din gade.',g1c:'Trin 1 af 3 · ca. 6 min',g2e:'Ord',g2h:'Hvert ord med billede og lyd',g2p:'En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.',g2c:'= at hilse (вітатися)',g3e:'Samtale',g3h:'Dialoger som i virkeligheden',g3p:'Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.',g4e:'Lommelygten',g4h:'Vis telefonen på apoteket',g4p:'Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.',g4c:'Vis med stor skrift',g5e:'Natkiosken',g5h:'Forstå priser og klokkeslæt, når de bliver sagt',g5p:'»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.',g6e:'Din uge',g6h:'Se, hvad du allerede kan sige',g6p:'Ikke kun tal: ugens nye sætninger – med lyd. Har man sprunget en dag over? Det er helt i orden.',g7e:'Medaljer',g7h:'Belønning for det, man har nået – uden pres',g7p:'Medaljer for ord, dage med læring og samtaler. I din egen rækkefølge – uden streaks og uden dårlig samvittighed.',g7c:'8 af 18 åbnet',n1:'Sådan ser det ud',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Tjek',kick:'Uden login · 5 minutter',
-h1:'Hjælp dine nye naboer<br><span class="grad">med at lære dansk.</span>',
+tyk:'Prøv på 1 minut',tyh:'Tre sætninger fra en dansk dag',tys:'Lyt og vælg, hvad det betyder. Hver rigtig sætning tænder et vindue.',tyc:'Fortsæt i spillet',tya:'Prøv igen',h1:'Hjælp dine nye naboer<br><span class="grad">med at lære dansk.</span>',
 lead:'NightLex er et sprogspil, hvor folk, der er flyttet til Danmark, lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
 start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Start uden login',pl2:'20 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
 ch1:'= 2:30',ch2:'Et vindue lyser op',ch3:'pr. svar',
@@ -265,12 +265,58 @@ window.nxApplySrc=function(){try{var q=new URLSearchParams(location.search),s=(q
   var raf=0,tx=0,ty=0;st.addEventListener('pointermove',function(e){var r=st.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5);ty=((e.clientY-r.top)/r.height-.5);if(!raf)raf=requestAnimationFrame(function(){raf=0;st.style.setProperty('--hx',(tx*12).toFixed(2)+'deg');st.style.setProperty('--hy',(ty*-10).toFixed(2)+'deg')})});
   st.addEventListener('pointerleave',function(){st.style.setProperty('--hx','0deg');st.style.setProperty('--hy','0deg')})})();
 /* ---------- смужка прочитаного вгорі й «прожектор» на картках (лише миша) ---------- */
-(function(){var b=document.createElement('div');b.className='rdbar';b.setAttribute('aria-hidden','true');document.body.appendChild(b);var t=false;
-  function u(){t=false;var h=document.documentElement.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0).toFixed(4)+')'}
-  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();
+(function(){var nav=document.getElementById('nav');if(!nav)return;var st=document.createElement('div');st.className='nav-st';st.setAttribute('aria-hidden','true');nav.appendChild(st);
+  /* вулиця під шапкою (20.12.2026): будиночки на всю ширину, вікна засвічуються в розкиданому порядку, поки гортаєш сторінку; унизу світиться вся */
+  var ws=[],ord=[],t=false,W=0;
+  function build(){if(innerWidth===W)return;W=innerWidth;st.innerHTML='';ws=[];var x=0,i=0,seed=11;var r=function(){seed=(seed*16807)%2147483647;return seed/2147483647};
+    while(x<W+40){var w=22+Math.round(r()*16),h=7+Math.round(r()*6),n=w>30?3:2,b=document.createElement('b');b.style.width=w+'px';b.style.height=h+'px';if(r()<.3)b.className='f';
+      for(var k=0;k<n;k++){var e=document.createElement('i');b.appendChild(e);ws.push(e)}st.appendChild(b);x+=w+2;i++}
+    ord=ws.map(function(_,k){return k});for(var a=ord.length-1;a>0;a--){var c=Math.floor(r()*(a+1)),z=ord[a];ord[a]=ord[c];ord[c]=z}}
+  function u(){t=false;build();var h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(1,scrollY/h):0,n=Math.round(p*ws.length);
+    ord.forEach(function(k,j){ws[k].classList.toggle('lit',j<n)});st.classList.toggle('all',p>.995)}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u();
   if(!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
   [].forEach.call(document.querySelectorAll('.tc,.inst li,.faq details'),function(c){c.classList.add('spot');c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})})})();
 
 /* фінал: велике вікно засвічується, коли до нього догортаєш (20.12.2026) */
 (function(){var w=document.getElementById('finWin');if(!w)return;if(!('IntersectionObserver' in window)){w.classList.add('lit');return}
   var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){w.classList.add('lit');o.disconnect()}})},{threshold:.6});o.observe(w)})();
+
+/* ---------- «Спробуй за 1 хвилину» (20.12.2026, автор: «зроби цікавішим» → «роби як радиш»): 3 фрази з данського дня, кожна вгадана засвічує вікно.
+   Голос — ті самі записи, що в грі (voice-da0/1.nightlex.com, ключі з data/audio/da_tts.json); немає запису чи заборонено — голос пристрою. Без оцінок і таймера. ---------- */
+(function(){var $=function(x){return document.querySelector(x)};var Q=$('#tryQ'),card=$('#tryCard'),end=$('#tryEnd');if(!Q||!card||!end)return;
+  var AU={'En kaffe, tak.':'1f3686333a56.m4a','Har I noget mod hovedpine?':'763ac5c1b38b.m4a','Hvad er klokken? Den er halv fire.':'1c3d26484c5a.m4a'};  /* ключ = ttsKey(текст) гри (99l_tts.js), Worker voice-da0 — ключ 0–7, da1 — 8–f */
+  var DA=['En kaffe, tak.','Har I noget mod hovedpine?','Hvad er klokken? Den er halv fire.'];
+  var T={uk:{n:'Фраза # з 3',l:'Послухати',nx:'Далі',ok:'Так!',no:'Майже.',r3:'Уся вулиця світиться!',rn:'Засвічено вікон: # з 3',d3:'У грі так щовечора: 20 хвилин — і нове вікно на твоїй вулиці.',dn:'У грі такі фрази повертаються, поки не запам’ятаються. Без поспіху.',
+      q:[[['Чай, дякую.','Каву, будь ласка.','Рахунок, будь ласка.'],1,'kaffe — кава, а tak — і «дякую», і «будь ласка».'],
+         [['У вас є щось від головного болю?','Де тут найближча аптека?','У мене болить зуб.'],0,'hovedpine — головний біль (hoved — голова). Фраза для аптеки.'],
+         [['Котра година? — Пів на п’яту (4:30).','Котра година? — Четверта (4:00).','Котра година? — Пів на четверту (3:30).'],2,'halv fire — «пів до четвертої», тобто 3:30: данці рахують до наступної години.']]},
+    en:{n:'Phrase # of 3',l:'Listen',nx:'Next',ok:'Yes!',no:'Almost.',r3:'The whole street is lit!',rn:'Windows lit: # of 3',d3:'That’s every evening in the game: 20 minutes — and a new window on your street.',dn:'In the game, phrases like these come back until they stick. No rush.',
+      q:[[['A tea, thanks.','A coffee, please.','The check, please.'],1,'kaffe = coffee, and tak means both “thanks” and “please”.'],
+         [['Do you have anything for a headache?','Where is the nearest pharmacy?','I have a toothache.'],0,'hovedpine = headache (hoved = head). A pharmacy phrase.'],
+         [['What time is it? — Half past four (4:30).','What time is it? — Four o’clock (4:00).','What time is it? — Half past three (3:30).'],2,'halv fire means “half to four”, so 3:30 — Danes count toward the next hour.']]}};
+  var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var k=0,got=0,au=null,gest=false;
+  function L(){return T[document.documentElement.getAttribute('data-lang')==='uk'?'uk':'en']}
+  function esc(t){var d=document.createElement('span');d.textContent=t;return d.innerHTML}
+  function say(t,btn){try{if(au){au.pause();au=null}var ss=window.speechSynthesis;if(ss)ss.cancel();if(btn)btn.classList.add('on');var off=function(){if(btn)btn.classList.remove('on')};
+    var dev=function(){try{if(!ss)return off();var u=new SpeechSynthesisUtterance(t);u.lang='da-DK';u.rate=.9;var v=(ss.getVoices()||[]).filter(function(x){return /^da/i.test(x.lang)})[0];if(v)u.voice=v;u.onend=off;ss.speak(u);setTimeout(off,5000)}catch(e){off()}};
+    var f=AU[t];if(!f||typeof Audio==='undefined')return dev();
+    au=new Audio('https://voice-da'+(/^[0-7]/.test(f)?0:1)+'.nightlex.com/'+f);au.onended=off;au.onerror=function(){au=null;dev()};var pr=au.play();if(pr&&pr.catch)pr.catch(function(){au=null;dev()})}catch(e){}}
+  function wins(){[].forEach.call(card.querySelectorAll('.try-w'),function(w){w.classList.toggle('lit',+w.getAttribute('data-w')<got)})}
+  function draw(){var t=L(),q=t.q[k];end.hidden=true;Q.hidden=false;
+    Q.innerHTML='<p class="try-n">'+esc(t.n.replace('#',k+1))+'</p><div class="try-ph"><button type="button" class="try-play" aria-label="'+esc(t.l)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button><p class="try-da" lang="da">'+esc(DA[k])+'</p></div>'
+      +'<div class="try-opts">'+q[0].map(function(o,i){return '<button type="button" class="try-o" data-i="'+i+'">'+esc(o)+'</button>'}).join('')+'</div><div class="try-fb" hidden></div>';
+    var pb=Q.querySelector('.try-play');pb.addEventListener('click',function(){gest=true;say(DA[k],pb)});
+    [].forEach.call(Q.querySelectorAll('.try-o'),function(b){b.addEventListener('click',function(){pick(+b.getAttribute('data-i'))})});
+    if(gest)say(DA[k],pb)}
+  function pick(i){var t=L(),q=t.q[k],ok=i===q[1];gest=true;
+    [].forEach.call(Q.querySelectorAll('.try-o'),function(b,j){b.disabled=true;if(j===q[1])b.classList.add('good');else if(j===i)b.classList.add('bad')});
+    if(ok){got++;wins();var w=card.querySelector('.try-w[data-w="'+(got-1)+'"]');if(w&&!red){w.classList.remove('burst');void w.offsetWidth;w.classList.add('burst')}}
+    var fb=Q.querySelector('.try-fb');fb.hidden=false;fb.innerHTML='<p><b>'+esc(ok?t.ok:t.no)+'</b> '+esc(q[2])+'</p><button type="button" class="btn ghost try-nx">'+esc(t.nx)+' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>';
+    fb.querySelector('.try-nx').addEventListener('click',function(){k++;if(k<3)draw();else done()})}
+  function done(){var t=L();Q.hidden=true;end.hidden=false;card.classList.toggle('all',got===3);
+    $('#tryRes').textContent=got===3?t.r3:t.rn.replace('#',got);$('#tryNote').textContent=got===3?t.d3:t.dn}
+  $('#tryAgain').addEventListener('click',function(){k=0;got=0;card.classList.remove('all');wins();draw()});
+  draw();
+  if(window.MutationObserver)new MutationObserver(function(){if(!end.hidden)done();else draw()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})})();
