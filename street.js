@@ -29,8 +29,7 @@ window.nxStreet=function(W){
   '<pattern id="xbrick" width="14" height="8" patternUnits="userSpaceOnUse"><path d="M0 .5h14M0 4.5h14M7 .5v4M0 4.5v4M14 4.5v4" stroke="#000" stroke-opacity=".16" stroke-width=".8" fill="none"/></pattern>'+
   '<pattern id="xtile" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 5.5q2-2.5 4 0t4 0" stroke="#000" stroke-opacity=".3" stroke-width="1" fill="none"/></pattern>'+
   '<pattern id="xcob" width="14" height="7" patternUnits="userSpaceOnUse"><ellipse cx="3.5" cy="2" rx="3" ry="1.5" fill="#fff" opacity=".07"/><ellipse cx="10.5" cy="5.5" rx="3" ry="1.5" fill="#fff" opacity=".06"/></pattern>'+
-  '<filter id="xblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>'+
-  '<filter id="xrb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.8 3.5"/></filter>'+
+  '<radialGradient id="xglg"><stop offset="0" stop-color="#ffc56b"/><stop offset=".55" stop-color="#ffc56b" stop-opacity=".55"/><stop offset="1" stop-color="#ffc56b" stop-opacity="0"/></radialGradient>'+
   '<clipPath id="xwc"><rect x="0" y="'+WT+'" width="'+W+'" height="'+(H-WT)+'"/></clipPath>'+
   '</defs>';
  // ---------- далеке місто ----------
@@ -89,7 +88,7 @@ window.nxStreet=function(W){
   var dx2=x0+hw/2-13,shop=(i%4===2);
   if(shop){s+='<rect x="'+(x0+8)+'" y="'+(G-44)+'" width="'+(hw-16)+'" height="44" fill="#2a1f2e"/><rect x="'+(x0+12)+'" y="'+(G-40)+'" width="'+(hw-24)+'" height="30" fill="url(#xwin)" opacity=".85"/>';
    var aw='';for(k=0;k<hw-12;k+=12)aw+='<path d="M'+(x0+6+k)+' '+(G-52)+'h12l-2 12h-8z" fill="'+(k/12%2?'#f3ead8':'#c23b4b')+'"/>';s+=aw+'<rect x="'+(x0+4)+'" y="'+(G-54)+'" width="'+(hw-8)+'" height="3" fill="#7a2230"/>';
-   glow+='<rect x="'+(x0+4)+'" y="'+(G-46)+'" width="'+(hw-8)+'" height="50" rx="10" fill="#ffc56b" opacity=".45" filter="url(#xblur)"/>'}
+   glow+='<rect x="'+(x0+4)+'" y="'+(G-46)+'" width="'+(hw-8)+'" height="50" rx="10" fill="url(#xglg)" opacity=".55"/>'}
   else{s+='<path d="M'+f(dx2-4)+' '+G+'V'+(G-36)+'q17-18 34 0V'+G+'z" fill="'+CREAM+'"/><path d="M'+f(dx2)+' '+G+'V'+(G-34)+'q13-14 26 0V'+G+'z" fill="#3a2430"/><path d="M'+f(dx2)+' '+(G-34)+'q13-14 26 0z" fill="url(#xwin)" opacity=".9"/><circle cx="'+f(dx2+20)+'" cy="'+(G-16)+'" r="1.6" fill="#e8c37a"/>';
    s+='<rect x="'+f(dx2-8)+'" y="'+(G-3)+'" width="42" height="3" fill="#6a5a70"/>';
    var lx=dx2+40;s+='<path d="M'+f(lx)+' '+(G-46)+'h6v3h-6z" fill="#2a2030"/><path d="M'+f(lx-1)+' '+(G-43)+'h8l-1 10h-6z" fill="url(#xwin)"/>';glow+='<circle cx="'+f(lx+3)+'" cy="'+(G-38)+'" r="16" fill="url(#xglow)"/>'}
@@ -120,7 +119,7 @@ window.nxStreet=function(W){
  var ppl=person(W*.233,52,{coat:'#c9a06a',scarf:'#c23b4b',hair:'#3a2418'})+person(W*.25,48,{coat:'#3d6e8f',long:1,hair:'#d9b36a',skin:'#f0c9a8',bag:'#8a3a4a'})+'<path d="M'+f(W*.24)+' '+(G-31)+'h'+f(W*.006)+'" stroke="#e8b996" stroke-width="2.4" stroke-linecap="round"/>'+person(W*.555,50,{coat:'#5d8a78',umb:'#c8102e',long:1,hair:'#2a1a14',skin:'#b98a63'})+person(W*.715,54,{coat:'#2f3a5c',scarf:'#e8c37a',hat:'#7b5c9e',hair:'#5a3a22',skin:'#8d5e3f'});
  // ---------- канал: відображення, брижі, човни ----------
  var water='<rect x="0" y="'+WT+'" width="'+W+'" height="'+(H-WT)+'" fill="url(#xwater)"/>';
- var reflect='<g clip-path="url(#xwc)" opacity=".38" filter="url(#xrb)"><g transform="translate(0 '+(2*WT)+') scale(1 -1)">'+houses+'</g></g>';
+ var reflect='<g clip-path="url(#xwc)" opacity=".28"><g transform="translate(0 '+(2*WT)+') scale(1 -1)">'+houses+'</g></g>';
  var streaks='';wins.forEach(function(w,j){if(!w||!w.x||j%2)return;streaks+='<rect class="ws" x="'+f(w.x+w.w/2-2)+'" y="'+(WT+6)+'" width="4" height="'+f(40+((j*13)%50))+'" fill="url(#xstreak)" opacity=".4"/>'});
  for(lxp=W*.08;lxp<W;lxp+=W*.21)streaks+='<rect x="'+f(lxp-3)+'" y="'+(WT+4)+'" width="6" height="80" fill="url(#xstreak)" opacity=".6"/>';
  var rip='';for(k=0;k<26;k++){var ry=WT+12+((k*37)%(H-WT-16)),rx=(k*191)%W;rip+='<path d="M'+f(rx)+' '+ry+'h'+(20+(k%5)*8)+'" stroke="#c8b8ff" stroke-opacity=".14" stroke-width="1.4"/>'}
@@ -135,7 +134,7 @@ window.nxStreet=function(W){
    if(o.flag)s+='<path d="M'+f(mx)+' '+f(by-mh)+'l12 4-12 4z" fill="#c8102e"/>'}
   return s}
  var boats=boat(W*.06,WT+30,W*.2,{mast:120,cabin:1,flag:1})+boat(W*.44,WT+40,W*.16,{mast:92,stripe:'#3d6e8f'})+boat(W*.7,WT+28,W*.22,{mast:132,cabin:1,flag:1,stripe:'#c23b4b'})+boat(W*.33,WT+62,W*.08,{stripe:'#e8c37a'});
- var boatRefl='<g clip-path="url(#xwc)" opacity=".3" filter="url(#xrb)"><g transform="translate(0 '+(2*WT+60)+') scale(1 -1)">'+boats+'</g></g>';
+ var boatRefl='<g clip-path="url(#xwc)" opacity=".22"><g transform="translate(0 '+(2*WT+60)+') scale(1 -1)">'+boats+'</g></g>';
  // ---------- прикраси за XP ----------
  var hw2=hs[2]||hs[0],hw3=hs[3]||hs[0],hw5=hs[5]||hs[1];
  var topWin=wins.filter(function(w){return w&&w.x&&w.h===1&&w.fi===1})[0]||wins.filter(function(w){return w&&w.x})[3];
@@ -154,6 +153,6 @@ window.nxStreet=function(W){
  items.fire='<g class="it fw" data-k="fire">'+[[.18,70,'#ff7aa8'],[.5,46,'#ffd36e'],[.72,84,'#a8e9cf']].map(function(p){var g='',px=W*p[0];for(var j=0;j<16;j++){var a3=j*Math.PI/8;g+='<path d="M'+f(px+8*Math.cos(a3))+' '+f(p[1]+8*Math.sin(a3))+'L'+f(px+32*Math.cos(a3))+' '+f(p[1]+32*Math.sin(a3))+'" stroke="'+p[2]+'" stroke-width="2.6" stroke-linecap="round"/><circle cx="'+f(px+36*Math.cos(a3))+'" cy="'+f(p[1]+36*Math.sin(a3))+'" r="1.8" fill="'+p[2]+'"/>'}return g}).join('')+'</g>';
  // ---------- складання ----------
  var sky='<rect x="0" y="0" width="'+W+'" height="'+G+'" fill="url(#xsky)"/><circle cx="'+f(W*.12)+'" cy="40" r="'+f(W*.5)+'" fill="url(#xmoonl)"/>';
- var out=defs+sky+'<g opacity=".5" filter="url(#xrb)">'+far+'</g>'+items.wheel+items.shoot+items.fire+items.lant+'<g>'+houses+'</g>'+'<g class="glows">'+glow+'</g>'+items.cat+items.flow+items.gar+quay+lamps+bol+ppl+items.ride+items.cafe+items.mus+items.tree+water+reflect+streaks+rip+boatRefl+boats+items.fly+'<rect x="0" y="0" width="'+W+'" height="'+G+'" fill="url(#xshade)" pointer-events="none"/>';
+ var out=defs+sky+'<g opacity=".42">'+far+'</g>'+items.wheel+items.shoot+items.fire+items.lant+'<g>'+houses+'</g>'+'<g class="glows">'+glow+'</g>'+items.cat+items.flow+items.gar+quay+lamps+bol+ppl+items.ride+items.cafe+items.mus+items.tree+water+reflect+streaks+rip+boatRefl+boats+items.fly+'<rect x="0" y="0" width="'+W+'" height="'+G+'" fill="url(#xshade)" pointer-events="none"/>';
  return '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">'+out+'</svg>'};
 })();
