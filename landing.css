@@ -277,25 +277,6 @@ html[data-lang=da] .learner,html[data-lang=da] .dane{display:none}
 /* ===== 7 глав із телефонами (4.12.2026) ===== */
 .tour{padding-top:clamp(40px,7vw,90px)}
 .tour-hd{text-align:center;margin-bottom:clamp(18px,4vw,40px)}
-.tour-list{display:grid;gap:clamp(48px,9vw,120px)}
-.ch{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,72px);--py:0px;--ry:0deg}
-.ch.r .ch-ph{order:2}
-.ch-ph{position:relative;display:grid;place-items:center;perspective:1200px;min-height:520px}
-.ch-halo{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,168,.42),rgba(143,107,255,.22) 55%,transparent 72%);filter:blur(10px);opacity:0;transform:scale(.6);transition:opacity 1.1s ease,transform 1.4s cubic-bezier(.2,.9,.3,1)}
-.ch:nth-child(3n+2) .ch-halo{background:radial-gradient(closest-side,rgba(255,210,122,.42),rgba(255,122,168,.2) 55%,transparent 72%)}
-.ch:nth-child(3n) .ch-halo{background:radial-gradient(closest-side,rgba(143,107,255,.45),rgba(110,200,255,.18) 55%,transparent 72%)}
-.ch-phone{position:relative;width:min(270px,62vw);transform-style:preserve-3d;transform:translateY(calc(70px + var(--py))) rotateX(22deg) rotateY(calc(var(--ry) + 18deg)) scale(.9);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,1,.3,1)}
-.ch.r .ch-phone{transform:translateY(calc(70px + var(--py))) rotateX(22deg) rotateY(calc(var(--ry) - 18deg)) scale(.9)}
-.ch.in .ch-phone{opacity:1;transform:translateY(var(--py)) rotateX(0) rotateY(var(--ry)) scale(1)}
-.ch.in .ch-halo{opacity:1;transform:scale(1);animation:chHalo 6s ease-in-out 1.2s infinite}
-.ch-phone .scr{position:relative;overflow:hidden}
-.ch-phone .scr img{display:block;width:100%;height:auto}
-.ch-phone .shine{position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.28) 50%,transparent 60%);transform:translateX(-70%);pointer-events:none}
-.ch.in .shine{animation:chShine 1.6s ease .7s 1 both}
-.ch-chip{position:absolute;right:max(2%,calc(50% - 205px));bottom:16%;z-index:3;padding:10px 14px;border-radius:16px;font-size:15px;font-weight:700;color:#fff;background:rgba(28,22,56,.82);border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 34px -10px #000,0 0 24px -6px rgba(255,122,168,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:translateY(16px) scale(.85);transition:opacity .5s ease 1s,transform .6s cubic-bezier(.3,1.6,.5,1) 1s}
-.ch.r .ch-chip{right:auto;left:max(2%,calc(50% - 205px))}
-.ch-chip b{color:#ffd27a}
-.ch.in .ch-chip{opacity:1;transform:none}
 .ch-tx{display:grid;gap:12px;align-content:center;opacity:0;transform:translateY(24px);transition:opacity .8s ease .25s,transform .9s cubic-bezier(.16,1,.3,1) .25s}
 .ch.in .ch-tx{opacity:1;transform:none}
 .ch-tx h3{font-family:Unbounded,var(--fd,sans-serif);font-size:clamp(24px,3.2vw,36px);line-height:1.15;margin:0}
@@ -308,18 +289,6 @@ html[data-lang=da] .learner,html[data-lang=da] .dane{display:none}
 .ch.in .win i{background:linear-gradient(180deg,#fff0b8,#ffc35c)}
 .ch.in .win i:nth-child(1){transition-delay:.45s}.ch.in .win i:nth-child(2){transition-delay:.6s}.ch.in .win i:nth-child(3){transition-delay:.75s}.ch.in .win i:nth-child(4){transition-delay:.9s}
 .ch-tx .demo-say,.ch-tx .flip,.ch-tx .chat{margin-top:6px;max-width:460px}
-@keyframes chShine{to{transform:translateX(70%)}}
-@keyframes chHalo{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-@media (max-width:820px){
- .ch{grid-template-columns:1fr;gap:18px}
- .ch.r .ch-ph{order:0}
- .ch-ph{min-height:0;padding:8px 0}
- .ch-phone{width:min(240px,64vw)}
- .ch-chip{right:4%;bottom:12%;font-size:14px}.ch.r .ch-chip{left:4%}
- .ch-tx{text-align:left}
-}
-@media (prefers-reduced-motion:reduce){.ch-phone,.ch-tx,.ch-chip,.ch-halo{transition:none!important;animation:none!important}.ch .shine{display:none}}
-.ch-phone .scr img{position:static!important;opacity:1!important;transform:none!important;visibility:visible!important}
 /* 4.12.2026 (колеги, лендінг): шапка щільніша — заголовки під нею не просвічують */
 .nav.on{background:rgba(18,15,36,.94)!important;backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
 /* друга дія — посилання, не друга велика кнопка (одна головна дія на першому екрані) */
@@ -331,15 +300,12 @@ html[data-lang=da] .learner,html[data-lang=da] .dane{display:none}
 @media (prefers-reduced-motion:reduce){.ph-mini.share::after,.ph-mini.add::after,.ph-mini.menu::after{animation:none!important;opacity:0}}
 
 /* 4.12 вечір (колеги): без JS усе видно; з JS — анімація появи */
-.tour-js .ch:not(.in) .ch-phone{opacity:0}
-html:not(.tour-js) .ch-tx,html:not(.tour-js) .ch-chip{opacity:1;transform:none}
 
 /* 4.12 вечір (колеги): кнопка після глав; /da/ — 3 глави; мобільний — спершу текст, потім телефон (менший); заголовок по центру */
 .tour-cta{display:grid;justify-items:center;gap:10px;text-align:center;margin-top:clamp(40px,7vw,80px)}
 .tour-cta small{color:var(--mut);font-size:14px}
 html[data-lang=da] .ch.no-da{display:none}
 .tour-hd{display:grid;justify-items:center}.tour-hd h2,.tour-hd .sub{text-align:center;margin-left:auto;margin-right:auto}
-@media (max-width:820px){.ch .ch-tx{order:-1}.ch-phone{width:min(206px,56vw)}.ch-ph{padding:0}}
 
 /* ===== вбудований браузер: помітна підказка (4.12.2026, перевірка автора на iPhone) ===== */
 .iab{position:relative;z-index:40;display:grid!important;grid-template-columns:1fr!important;gap:10px!important;padding:16px 18px 16px!important;padding-top:calc(16px + env(safe-area-inset-top))!important;
@@ -384,18 +350,14 @@ body{background:var(--bg)}
 .dane{background:radial-gradient(120% 140% at 100% 0%,#FF8FB7 0%,#B4487C 38%,#5B2D8C 100%)!important;color:#fff!important;box-shadow:0 18px 44px -14px rgba(180,72,124,.6),inset 0 1px 0 rgba(255,255,255,.28)!important}
 .dane small{color:#F1E6FF!important}.dane svg{background:#fff;color:#3A1A4E;border-radius:50%;padding:6px;width:34px!important;height:34px!important;flex:0 0 34px}
 /* номер глави — віконце золоте, бульбашки — тепліші */
-.ch-chip{background:rgba(38,30,82,.92)!important;border-color:rgba(255,210,122,.35)!important}
 .dane svg,.dane svg path{stroke:#3A1A4E!important;color:#3A1A4E!important}
 /* 4.12.2026 (автор): у підвалі активні лише обовʼязкові «Приватність» і «Джерела й ліцензії»; решта — неактивні, поки не готові */
 .foot .foot-off{color:var(--dim);opacity:.55;cursor:default;pointer-events:none}
 /* 5.12.2026 (знімок автора): плаваюча «Відкрий у Safari» не закриває підвал */
 .iab-on .foot{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 /* 5.12.2026 (автор: «треба вау-ефект», варіант 1): у главі «Ліхтарик» ліхтар на знімку «дихає» теплим світлом, а за телефоном — тепле сяйво */
-.ch-ph.lt .lt-glow{position:absolute;left:19%;top:22.6%;width:36%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,226,160,.62),rgba(255,176,96,.22) 42%,transparent 70%);mix-blend-mode:screen;pointer-events:none;animation:ltGlow 2.8s ease-in-out infinite}
-.ch-ph.lt .ch-halo{background:radial-gradient(circle at 50% 42%,rgba(255,196,120,.5),rgba(255,150,90,.16) 45%,transparent 70%)!important;animation:ltHalo 3.6s ease-in-out infinite}
 @keyframes ltGlow{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(.9)}45%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}60%{opacity:.8}}
 @keyframes ltHalo{0%,100%{filter:blur(10px) brightness(.9)}50%{filter:blur(10px) brightness(1.3)}}
-@media (prefers-reduced-motion:reduce){.ch-ph.lt .lt-glow,.ch-ph.lt .ch-halo{animation:none}.ch-ph.lt .lt-glow{opacity:.8}}
 /* 5.12.2026 (автор: «якось гарніше зробити»): глава «Розмова» — справжній чат кав'ярні: заголовок, переклад під фразою, підказка NightLex */
 .ch-tx .chat{gap:9px;padding:14px 12px 14px;border-radius:22px;background:linear-gradient(170deg,rgba(255,255,255,.06),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 20px 40px -26px rgba(255,122,168,.45)}
 .chat-hd{display:flex;align-items:center;gap:10px;padding:0 2px 8px;margin-bottom:2px;border-bottom:1px solid rgba(255,255,255,.07)}
@@ -411,4 +373,100 @@ body{background:var(--bg)}
 .chat .tip i{font-style:normal;color:#FFD27A;text-shadow:0 0 10px rgba(255,210,122,.9)}
 /* 5.12.2026 (QA + знімок автора): виріз камери в макеті телефона більше не закриває заголовок екрана гри — знімок трохи нижче, низ ховається за рамкою */
 .scr img{top:18px;bottom:auto;height:100%}
-.ch-phone .scr{padding-top:18px}
+
+/* ===== «Як це виглядає» — один телефон, екрани змінюються під час прокрутки (20.12.2026, автор: «модернізуй і покращ наш лендінг візуально з вау-ефектом»).
+   Замість 7 окремих телефонів: телефон стоїть (sticky), кожна глава засвічує своє віконце в ряду з 7, екран відкривається «шторкою», ореол міняє колір.
+   Без JS і з reduced-motion — усе видно, без руху. ===== */
+.tour-sc{display:grid;grid-template-columns:minmax(300px,.85fr) 1.15fr;gap:clamp(32px,6vw,96px);align-items:start}
+.tour-dev{position:sticky;top:max(80px,calc(50vh - 345px));display:grid;justify-items:center;gap:22px;z-index:1;--h1:rgba(255,122,168,.42);--h2:rgba(143,107,255,.22)}
+.td-stage{position:relative;display:grid;place-items:center;perspective:1300px}
+.td-halo{position:absolute;width:150%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,var(--h1),var(--h2) 55%,transparent 72%);filter:blur(16px);transition:background 1s ease;animation:chHalo 6s ease-in-out infinite;pointer-events:none}
+.td-phone{width:min(310px,calc((100svh - 200px)/2.16));animation:none;transform:rotateY(var(--try,-7deg)) rotateX(var(--trx,5deg)) rotateZ(-1.5deg);transition:transform 1s cubic-bezier(.16,1,.3,1);will-change:transform}
+.td-scr img{opacity:1;clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path .85s cubic-bezier(.65,0,.35,1),transform 1.2s cubic-bezier(.16,1,.3,1)}
+.td-scr img.was{clip-path:inset(0);transform:none;z-index:1}
+.td-scr img.on{clip-path:inset(0);transform:none;z-index:2}
+.td-phone .shine{position:absolute;inset:-20% -60%;z-index:4;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.26) 50%,transparent 60%);transform:translateX(-70%);pointer-events:none}
+.td-phone.flash .shine{animation:chShine 1.1s ease .15s 1 both}
+@keyframes chShine{to{transform:translateX(70%)}}
+@keyframes chHalo{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.td-chips .ch-chip{position:absolute;right:-14%;bottom:17%;z-index:5;padding:10px 14px;border-radius:16px;font-size:15px;font-weight:700;color:#fff;background:rgba(38,30,82,.92);border:1px solid rgba(255,210,122,.35);box-shadow:0 14px 34px -10px #000,0 0 24px -6px rgba(255,122,168,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:translateY(16px) scale(.85);transition:opacity .4s ease,transform .55s cubic-bezier(.3,1.6,.5,1);white-space:nowrap;pointer-events:none}
+.td-chips .ch-chip:nth-child(even){right:auto;left:-14%;bottom:30%}
+.td-chips .ch-chip.on{opacity:1;transform:none;transition-delay:.45s}
+.td-chips .ch-chip b{color:#ffd27a}
+.td-phone .lt-glow{position:absolute;left:19%;top:24.6%;width:36%;aspect-ratio:1;z-index:3;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,226,160,.62),rgba(255,176,96,.22) 42%,transparent 70%);mix-blend-mode:screen;pointer-events:none;opacity:0;transition:opacity .6s}
+.tour-dev[data-i="4"] .lt-glow{opacity:1;animation:ltGlow 2.8s ease-in-out infinite}
+/* ряд із 7 віконець: кожна глава засвічує своє */
+.td-wins{display:flex;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.td-wins i{position:relative;width:20px;height:24px;border-radius:6px 6px 3px 3px;background:#2a2150;border:1px solid rgba(255,255,255,.16);transition:background .5s ease,box-shadow .6s ease,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.td-wins i::after{content:"";position:absolute;inset:3px;background:linear-gradient(90deg,transparent 46%,rgba(0,0,0,.35) 46% 54%,transparent 54%),linear-gradient(180deg,transparent 46%,rgba(0,0,0,.35) 46% 54%,transparent 54%)}
+.td-wins i.lit{background:linear-gradient(180deg,#fff0b8,#ffc35c);box-shadow:0 0 16px -2px rgba(255,210,122,.9)}
+.td-wins i.cur{transform:translateY(-3px) scale(1.12)}
+html[data-lang=da] .td-wins i.no-da,html[data-lang=da] .td-chips .no-da{display:none}
+/* глави: неактивні — притихлі */
+.tour-list{display:grid}
+.tour-sc .ch{min-height:min(82vh,760px);display:grid;align-content:center;padding:clamp(20px,4vh,40px) 0}
+.tour-js .tour-sc .ch-tx{opacity:.26;transform:none;transition:opacity .5s ease}
+.tour-js .tour-sc .ch.act .ch-tx{opacity:1}
+.tour-sc .ch:first-child{min-height:min(70vh,640px)}
+@media (max-width:820px){
+ .tour-sc{grid-template-columns:1fr;gap:0}
+ .tour-dev{top:66px;gap:10px;padding:6px 0 4px}
+ .td-phone{width:min(150px,38vw,18svh);padding:6px;border-radius:26px}
+ .td-phone .scr{border-radius:20px;padding-top:10px}
+ .td-phone .notch{top:9px;width:40px;height:10px;margin-left:-20px}
+ .td-chips .ch-chip{right:-62%;bottom:20%;font-size:13px;padding:8px 11px}
+ .td-chips .ch-chip:nth-child(even){left:-62%;bottom:34%}
+ .td-wins{gap:8px;padding:7px 10px}.td-wins i{width:15px;height:18px}
+ .tour-dev{z-index:3;padding:8px 0 26px}
+ .tour-dev::after{content:"";position:absolute;z-index:-1;top:-90px;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:radial-gradient(130% 100% at 50% 0%,rgba(46,35,102,.95),rgba(32,25,74,.95) 55%,rgba(25,19,60,.95));-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 30px),transparent);pointer-events:none}
+ .tour-sc .ch,.tour-sc .ch:first-child{min-height:62svh;align-content:start;padding:14px 0 0}
+ .tour-sc .ch-tx{padding:18px 18px 20px;border-radius:22px;background:rgba(30,24,62,.82);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),0 24px 50px -24px #000;transition:box-shadow .5s ease}
+ .tour-js .tour-sc .ch-tx{opacity:var(--tv,1);transition:box-shadow .5s ease}
+ .tour-js .tour-sc .ch.act .ch-tx{box-shadow:inset 0 0 0 1px rgba(255,210,122,.4),0 0 34px -12px rgba(255,122,168,.55),0 24px 50px -24px #000}
+}
+@media (prefers-reduced-motion:reduce){.td-phone,.td-scr img,.td-chips .ch-chip,.td-wins i,.td-halo{transition:none!important;animation:none!important}.td-phone .shine{display:none}}
+
+/* ===== вау-деталі 20.12.2026: живі фрази, нахил телефона, смужка прочитаного, «прожектор» ===== */
+/* біжучі данські фрази між першим екраном і главами (два ряди назустріч; дотик/курсор — пауза) */
+.mq{position:relative;display:grid;gap:12px;padding:clamp(18px,3vw,30px) 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.mq-row{display:flex;overflow:hidden}
+.mq-track{display:flex;gap:12px;flex:none;padding-right:12px;animation:mq 46s linear infinite}
+.mq-row.rev .mq-track{animation-direction:reverse;animation-duration:52s}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{display:inline-flex;align-items:center;gap:9px;flex:none;padding:10px 16px;border-radius:999px;font-weight:700;font-size:15.5px;white-space:nowrap;color:#efe9ff;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.mq-track span i{width:9px;height:11px;border-radius:3px 3px 2px 2px;background:linear-gradient(180deg,#fff0b8,#ffc35c);box-shadow:0 0 10px rgba(255,210,122,.8)}
+.mq-row.rev .mq-track span i{background:linear-gradient(180deg,#ffd0e2,#ff8fb7);box-shadow:0 0 10px rgba(255,122,168,.7)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* перший екран: телефон із фішками злегка повертається за курсором */
+.hero .stage{transform:perspective(1100px) rotateY(var(--hx,0deg)) rotateX(var(--hy,0deg));transition:transform .6s cubic-bezier(.16,1,.3,1)}
+/* смужка прочитаного */
+.rdbar{position:fixed;left:0;right:0;top:0;height:3px;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--lav),var(--mint),var(--peach),var(--pink));box-shadow:0 0 12px rgba(255,122,168,.55);pointer-events:none}
+/* «прожектор» за курсором на картках */
+.spot{position:relative;isolation:isolate}
+.spot::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,122,168,.14),rgba(143,107,255,.06) 45%,transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.spot:hover::after{opacity:1}
+@media (min-width:900px){.faq{grid-template-columns:1fr 1fr;align-items:start;max-width:none}}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none}.hero .stage{transform:none;transition:none}}
+
+/* перший екран: заголовок і кнопка з'являються по черзі, падучі зорі, третя смуга сяйва */
+.hero-txt>*{animation:heroIn .9s cubic-bezier(.16,1,.3,1) both}
+.hero-txt>:nth-child(2){animation-delay:.08s}.hero-txt>:nth-child(3){animation-delay:.18s}.hero-txt>:nth-child(4){animation-delay:.28s}.hero-txt>:nth-child(5){animation-delay:.38s}
+@keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.shoot{position:absolute;top:12vh;left:58vw;width:130px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);opacity:0;transform:rotate(-24deg);filter:drop-shadow(0 0 6px #fff);animation:shoot 11s ease-in 3s infinite}
+.shoot.s2{top:26vh;left:18vw;width:90px;animation-duration:14s;animation-delay:8s}
+@keyframes shoot{0%{opacity:0;transform:rotate(-24deg) translateX(0)}2%{opacity:1}7%{opacity:0;transform:rotate(-24deg) translateX(-38vw)}100%{opacity:0;transform:rotate(-24deg) translateX(-38vw)}}
+.aur.a3{width:90vw;height:18vh;left:5vw;top:2vh;opacity:.3;background:linear-gradient(90deg,transparent,rgba(143,107,255,.55),rgba(168,233,207,.5),rgba(255,122,168,.4),transparent);border-radius:40%;animation:aur3 22s ease-in-out infinite alternate}
+@keyframes aur3{from{transform:skewX(-12deg) translateX(-4vw) scaleY(.8)}to{transform:skewX(10deg) translateX(5vw) scaleY(1.15)}}
+/* фінал: велике вікно засвічується, коли до нього догортаєш */
+.fin-win{position:relative;width:104px;height:150px;margin:0 auto 26px}
+.fw-fr{position:absolute;left:0;top:0;width:104px;height:126px;display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:9px;border-radius:52px 52px 8px 8px;background:#2a2150;border:2px solid rgba(255,255,255,.18);box-shadow:0 0 0 6px rgba(255,255,255,.04);transition:box-shadow 1.2s ease .6s}
+.fw-fr i{background:rgba(255,255,255,.07);transition:background .7s ease}
+.fw-fr i:nth-child(1){border-radius:40px 0 0 0}.fw-fr i:nth-child(2){border-radius:0 40px 0 0}
+.fw-sill{position:absolute;left:-10px;right:-10px;top:124px;height:10px;border-radius:4px;background:#3a3168;box-shadow:inset 0 2px 0 rgba(255,255,255,.12)}
+.fw-ray{position:absolute;left:50%;top:60px;width:340px;height:300px;margin-left:-170px;background:radial-gradient(closest-side,rgba(255,210,122,.38),rgba(255,122,168,.12) 55%,transparent 75%);opacity:0;transform:scale(.6);transition:opacity 1.4s ease .8s,transform 1.6s cubic-bezier(.16,1,.3,1) .8s;pointer-events:none;z-index:-1}
+.fin-win.lit .fw-fr i{background:linear-gradient(180deg,#fff0b8,#ffc35c)}
+.fin-win.lit .fw-fr i:nth-child(1){transition-delay:.1s}.fin-win.lit .fw-fr i:nth-child(2){transition-delay:.3s}.fin-win.lit .fw-fr i:nth-child(3){transition-delay:.5s}.fin-win.lit .fw-fr i:nth-child(4){transition-delay:.7s}
+.fin-win.lit .fw-fr{box-shadow:0 0 0 6px rgba(255,210,122,.12),0 0 60px 6px rgba(255,190,100,.55)}
+.fin-win.lit .fw-ray{opacity:1;transform:none}
+.final{isolation:isolate}
+@media (prefers-reduced-motion:reduce){.hero-txt>*{animation:none}.shoot,.aur.a3{display:none}.fw-fr,.fw-fr i,.fw-ray{transition:none}}

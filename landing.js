@@ -28,7 +28,7 @@ a1:'Open app.nightlex.com in Chrome',a2:'Tap ⋮ at the top right',a3:'Choose �
 inst_note:'Tip: on iPhone your progress is safer when the game is on the home screen.',
 e_tr:'Honestly',h_tr:'We make this for people, not for ads',
 t1:'Open',t2:'Your data is yours',t2p:'Your progress stays on your phone.',
-t3:'Honest about the texts',t3p:'Words and sentences were written by AI. Danish speakers have started checking them — we fix every mistake they find.',t4:'Who is behind this?',t4p:'NightLex is a small independent project for Ukrainians in Denmark. The texts and exercises were written by AI; native speakers are checking them step by step, and we fix every mistake they find.',
+t3:'Honest about the texts',t3p:'Words and sentences were written by AI. Danish speakers have started checking them — we fix every mistake they find.',t4:'Who is behind this?',t4p:'NightLex is a small independent project. The texts and exercises were written by AI; native speakers are checking them step by step, and we fix every mistake they find.',
 dn:'Know a Dane? Ask them to check our sentences',dnp:'5 minutes · send them the link nightlex.com/da',
 e_faq:'Questions',h_faq:'Common questions',
 q1:'Do I need to sign up?',a1x:'Not to start. Open the game and start learning right away — no email, no password.',
@@ -41,8 +41,8 @@ q6:'How much time a day?',a6x:'You choose the pace: up to 20, 30 or 60 minutes a
 h_final:'Your first window lights up<br><span class="grad">tonight.</span>',start2:'Start learning',fin_s:'Start without sign-up · iPhone & Android',
 ft1:'Privacy',ft2:'Sources & licenses',ft3:'Native speaker check'};
 var DA={g3n:'Café i København',g3l:'dialog A1',g3b4:'«tak» til sidst gør det høfligt',g5c:'= 2.30',tcta_s:'Start uden login · 20 minutter om dagen',tcta:'Tjek sætninger',e_tour:'Sådan ser det ud',h_tour:'Sådan ser spillet ud',sub_tour:'Rul ned – hver skærm tænder lys i endnu et vindue.',g1e:'Hver aften',g1h:'Din aften — 3 trin',g1p:'Repetition → nye ord → øvelse. Én lyserød knap viser vejen: 20 minutter, og der tændes lys i et vindue på din gade.',g1c:'Trin 1 af 3 · ca. 6 min',g2e:'Ord',g2h:'Hvert ord med billede og lyd',g2p:'En tegning, et eksempel og rigtig udtale. Ordet kommer igen, lige når man er ved at glemme det.',g2c:'= at hilse (вітатися)',g3e:'Samtale',g3h:'Dialoger som i virkeligheden',g3p:'Café, læge, arbejde. Vælg et svar eller sig det højt — spillet hjælper, hvis noget er forkert.',g4e:'Lommelygten',g4h:'Vis telefonen på apoteket',g4p:'Sætninger til apotek, læge, skole og 112. Med stor skrift — eller spillet siger dem for dig. Gem dine egne under »Mine sætninger«.',g4c:'Vis med stor skrift',g5e:'Natkiosken',g5h:'Forstå priser og klokkeslæt, når de bliver sagt',g5p:'»halvfems« er 90, »halv tre« er 2.30. Danske tal er svære — her bliver de til at forstå.',g6e:'Din uge',g6h:'Se, hvad du allerede kan sige',g6p:'Ikke kun tal: ugens nye sætninger – med lyd. Har man sprunget en dag over? Det er helt i orden.',g7e:'Medaljer',g7h:'Belønning for det, man har nået – uden pres',g7p:'Medaljer for ord, dage med læring og samtaler. I din egen rækkefølge – uden streaks og uden dårlig samvittighed.',g7c:'8 af 18 åbnet',n1:'Sådan ser det ud',n2:'Gaden',n3:'På telefonen',n4:'Spørgsmål',open:'Tjek',kick:'Uden login · 5 minutter',
-h1:'Hjælp ukrainere<br><span class="grad">med at lære dansk.</span>',
-lead:'NightLex er et sprogspil, hvor ukrainere lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
+h1:'Hjælp dine nye naboer<br><span class="grad">med at lære dansk.</span>',
+lead:'NightLex er et sprogspil, hvor folk, der er flyttet til Danmark, lærer dansk til hverdagen: apoteket, lægen, skolen, arbejdet. Har du dansk som modersmål? Giv os 5 minutter og tjek vores sætninger.',
 start:'Tjek sætninger · 5 min',sec:'Se spillet',pl1:'Start uden login',pl2:'20 min om dagen',pl3:'iPhone og Android',pl4:'Fra begynder til B2',
 ch1:'= 2:30',ch2:'Et vindue lyser op',ch3:'pr. svar',
 e_life:'Til hverdagen',h_life:'Det, man har brug for i morgen',sub_life:'Ikke “katten er på bordet” — men de sætninger og tal, man møder hver dag i Danmark.',
@@ -60,7 +60,7 @@ a1:'Åbn app.nightlex.com i Chrome',a2:'Tryk på ⋮ øverst til højre',a3:'Væ
 inst_note:'Tip: på iPhone gemmes dine fremskridt bedst, når spillet ligger på hjemmeskærmen.',
 e_tr:'Ærligt',h_tr:'Vi laver det for mennesker, ikke for reklamer',
 t1:'Åben',t2:'Dine data er dine',t2p:'Elevernes fremskridt bliver på deres telefon.',
-t3:'Ærligt om teksterne',t3p:'Ord og sætninger er skrevet af AI. Danskere er begyndt at tjekke dem — og vi retter hver fejl, de finder. Måske også dig?',t4:'Hvem står bag — og hvad sker der med mine svar?',t4p:'NightLex er et lille, uafhængigt projekt for ukrainere i Danmark. Dine svar gemmes på en server i EU uden dit navn, medmindre du selv skriver det, og bruges kun til at rette sætningerne.',
+t3:'Ærligt om teksterne',t3p:'Ord og sætninger er skrevet af AI. Danskere er begyndt at tjekke dem — og vi retter hver fejl, de finder. Måske også dig?',t4:'Hvem står bag — og hvad sker der med mine svar?',t4p:'NightLex er et lille, uafhængigt projekt. Dine svar gemmes på en server i EU uden dit navn, medmindre du selv skriver det, og bruges kun til at rette sætningerne.',
 dn:'Er du dansker? Hjælp os med at tjekke sætningerne',dnp:'5 minutter · uden login · dine svar gemmes på vores server',
 e_faq:'Spørgsmål',h_faq:'Ofte stillede spørgsmål',
 q1:'Skal jeg oprette en konto?',a1x:'Ikke for at komme i gang. Du åbner spillet og går i gang med det samme — uden e-mail og adgangskode.',
@@ -70,7 +70,7 @@ q4:'Hvad sker der med mine svar?',a4x:'De gemmes på vores server i EU og bruges
 q5:'Hvem tjekker teksterne?',a5x:'Ord, sætninger og oversættelser er skrevet og tjekket af AI. Danskere er begyndt at læse dem igennem, og vi retter hver fejl, de finder.',
 q7:'Hvad koster det?',a7x:'Lige nu er alle dele af spillet åbne. Senere kommer NightLex Plus til dem, der vil øve mere med AI: stemmesamtaler med AI, forklaringer på dine fejl, feedback på dine skriftlige opgaver til PD2 og PD3 og komplette øveprøver. Pris og dato skriver vi her i god tid.',
 q6:'Hvor meget tid tager det om dagen?',a6x:'Man vælger selv tempoet: op til 20, 30 eller 60 minutter om dagen. Springer man en dag over, er det helt fint.',
-h_final:'Giv en ukrainsk nabo en hånd<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Start uden login · iPhone og Android',
+h_final:'Giv en ny nabo en hånd<br><span class="grad">med dansken i aften.</span>',start2:'Tjek sætninger · 5 min',fin_s:'Start uden login · iPhone og Android',
 ft1:'Privatliv',ft2:'Kilder og licenser',ft3:'Sprogtjek for dansktalende'};
 var UK={};$$('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(!(k in UK))UK[k]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
 var LANG=root.getAttribute('data-lang')||'uk';
@@ -85,7 +85,7 @@ function setLang(l){LANG=l;var d=l==='en'?EN:l==='da'?DA:UK;root.lang=l;root.set
  if(l==='da'){if(m)m.href=CHECK;if(f)f.href=CHECK;var tc=$('#ctaTour');if(tc)tc.href=CHECK;if(s)s.href=withFrom(APP)}else if(s)s.href='#install';
  if(l==='da')$$('a.btn.sm.main[data-app]').forEach(function(a){a.href=CHECK});   /* (QA) на /da/ кнопка «Tjek» угорі — на перевірку речень, як головна */
  if(window.nxApplySrc)nxApplySrc();
- var pre=l==='en'?'en':'ua';$$('#scr img,.ch-phone img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.webp'});
+ var pre=l==='en'?'en':'ua';$$('#scr img,.td-phone img').forEach(function(i){i.src='/img/app/'+pre+'_'+i.getAttribute('data-shot')+'.webp'});
  stName=null;xpDraw(+($('#xp')||{}).value||0)}
 $$('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-set');var p=l==='uk'?'/':'/'+l+'/';
  if(location.pathname!==p){location.href=p+(location.search||'');return}setLang(l)})});
@@ -221,11 +221,39 @@ window.nxApplySrc=function(){try{var q=new URLSearchParams(location.search),s=(q
 /* 4.12.2026 (автор: «більше екранів з телефоном, щоб кожен щось розповідав» + «анімацію, щоб було вау»): 7 глав.
    Глава заходить у кадр → номер-віконце засвічується, телефон виринає з 3D-нахилу, сяйво розгорається, відблиск пробігає екраном, бульбашка вискакує.
    Під час прокрутки телефон трохи «пливе» (паралакс). prefers-reduced-motion — усе одразу, без руху. */
-(function(){try{var L=[].slice.call(document.querySelectorAll('.tour .ch'));if(!L.length)return;document.documentElement.classList.add('tour-js');
+/* ---------- «Як це виглядає»: телефон стоїть, екрани змінюються (20.12.2026) ---------- */
+(function(){try{var sc=document.getElementById('tourSc');if(!sc)return;var dev=sc.querySelector('.tour-dev'),ph=sc.querySelector('.td-phone');
+  var vis=function(e){return e.offsetParent!==null};var steps=[].slice.call(sc.querySelectorAll('.ch')).filter(vis);if(!steps.length)return;
+  document.documentElement.classList.add('tour-js');
   var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(red||!('IntersectionObserver' in window)){L.forEach(function(c){c.classList.add('in')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px 12% 0px'});
-  L.forEach(function(c){io.observe(c)});
-  var tick=false;function par(){tick=false;var vh=innerHeight;L.forEach(function(c){var r=c.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;
-    var k=((r.top+r.height/2)-vh/2)/vh;c.style.setProperty('--py',(k*-36).toFixed(1)+'px');c.style.setProperty('--ry',(k*(c.classList.contains('r')?-7:7)).toFixed(2)+'deg')})}
-  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}catch(e){}})();
+  var HALO=[['rgba(255,122,168,.42)','rgba(143,107,255,.22)'],['rgba(255,210,122,.42)','rgba(255,122,168,.2)'],['rgba(143,107,255,.45)','rgba(110,200,255,.18)'],['rgba(255,196,120,.5)','rgba(255,150,90,.16)'],['rgba(120,230,200,.36)','rgba(143,107,255,.22)'],['rgba(255,122,168,.4)','rgba(255,210,122,.2)'],['rgba(168,140,255,.45)','rgba(255,122,168,.2)']];
+  var cur=-1;
+  function show(k){if(k===cur)return;var prev=cur;cur=k;var n=steps[k].getAttribute('data-n');dev.setAttribute('data-i',n);
+    var h=HALO[(+n-1)%HALO.length];dev.style.setProperty('--h1',h[0]);dev.style.setProperty('--h2',h[1]);
+    [].forEach.call(sc.querySelectorAll('.td-scr img'),function(im){var on=im.getAttribute('data-i')===n;
+      if(on){im.classList.remove('was');im.classList.add('on')}else if(im.classList.contains('on')){im.classList.remove('on');im.classList.add('was')}else im.classList.remove('was')});
+    [].forEach.call(sc.querySelectorAll('.td-chips .ch-chip'),function(c){c.classList.toggle('on',c.getAttribute('data-i')===n)});
+    var ws=[].slice.call(sc.querySelectorAll('.td-wins i')).filter(vis);ws.forEach(function(w,j){w.classList.toggle('lit',j<=k);w.classList.toggle('cur',j===k)});
+    steps.forEach(function(s,j){s.classList.toggle('act',j===k);if(j<=k)s.classList.add('in')});
+    if(prev>=0&&!red){ph.classList.remove('flash');void ph.offsetWidth;ph.classList.add('flash')}}
+  var tick=false;function upd(){tick=false;var st2=[].slice.call(sc.querySelectorAll('.ch')).filter(vis);if(!st2.length)return;if(st2.length!==steps.length){steps=st2;cur=-1}var vh=innerHeight,line=vh*(innerWidth<=820?.78:.55),k=0;
+    steps.forEach(function(s,j){if(s.getBoundingClientRect().top<line)k=j});show(k);
+    if(innerWidth<=820){var db=dev.getBoundingClientRect().bottom-14;steps.forEach(function(s){var t=s.querySelector('.ch-tx');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--tv',Math.max(0,Math.min(1,(r.top-db+30)/56)).toFixed(3))})}else steps.forEach(function(s){var t=s.querySelector('.ch-tx');if(t)t.style.removeProperty('--tv')});
+    if(red)return;var r=steps[k].getBoundingClientRect(),p=Math.max(0,Math.min(1,(line-r.top)/Math.max(1,r.height)));
+    ph.style.setProperty('--try',((p-.5)*-16-2).toFixed(2)+'deg');ph.style.setProperty('--trx',(5-p*4).toFixed(2)+'deg')}
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
+  if(window.MutationObserver)new MutationObserver(function(){requestAnimationFrame(upd)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})}catch(e){}})();
+/* ---------- перший екран: телефон злегка повертається за курсором (лише миша) ---------- */
+(function(){var st=document.querySelector('.hero .stage');if(!st||!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var raf=0,tx=0,ty=0;st.addEventListener('pointermove',function(e){var r=st.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5);ty=((e.clientY-r.top)/r.height-.5);if(!raf)raf=requestAnimationFrame(function(){raf=0;st.style.setProperty('--hx',(tx*12).toFixed(2)+'deg');st.style.setProperty('--hy',(ty*-10).toFixed(2)+'deg')})});
+  st.addEventListener('pointerleave',function(){st.style.setProperty('--hx','0deg');st.style.setProperty('--hy','0deg')})})();
+/* ---------- смужка прочитаного вгорі й «прожектор» на картках (лише миша) ---------- */
+(function(){var b=document.createElement('div');b.className='rdbar';b.setAttribute('aria-hidden','true');document.body.appendChild(b);var t=false;
+  function u(){t=false;var h=document.documentElement.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0).toFixed(4)+')'}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u();
+  if(!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+  [].forEach.call(document.querySelectorAll('.tc,.inst li,.faq details'),function(c){c.classList.add('spot');c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})})})();
+
+/* фінал: велике вікно засвічується, коли до нього догортаєш (20.12.2026) */
+(function(){var w=document.getElementById('finWin');if(!w)return;if(!('IntersectionObserver' in window)){w.classList.add('lit');return}
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){w.classList.add('lit');o.disconnect()}})},{threshold:.6});o.observe(w)})();
