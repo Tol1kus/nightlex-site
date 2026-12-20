@@ -580,3 +580,19 @@ section[id]{scroll-margin-top:76px}
 .try-said li span{display:grid;min-width:0;line-height:1.3}
 .try-said li b{font-size:15px;color:#fff;overflow-wrap:anywhere}
 .try-said li small{font-size:13.5px;color:var(--mut);overflow-wrap:anywhere}
+
+/* 20.12.2026 (автор: «показати, що це веб-версія, і як поставити на телефон, а потім сама гра»): рядок «Вебверсія» під кнопками, інструкція одразу після першого екрана */
+.webv{display:flex;align-items:flex-start;gap:9px;margin:14px 0 0;max-width:34em;color:var(--mut);font-size:15px;line-height:1.45}
+.webv svg{flex:0 0 20px;width:20px;height:20px;margin-top:1px;fill:none;stroke:var(--pink2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.webv b{color:#fff}
+.in-go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:20px}
+.in-go .btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.in-desk{margin:0;color:var(--mut);max-width:30em}
+@media (max-width:820px){
+ .inst{gap:10px}
+ .inst li{grid-template-columns:96px minmax(0,1fr);justify-items:start;align-items:center;text-align:left;gap:14px;padding:12px 14px 12px 34px}
+ .inst li::before{left:12px;top:50%;transform:translateY(-50%)}
+ .inst .ph-mini{width:96px;height:64px;border-radius:14px}
+ .inst .ph-mini b{font-size:9.5px;padding:4px 6px}
+ .in-go .btn{width:100%}
+}
